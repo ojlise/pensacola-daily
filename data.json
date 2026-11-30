@@ -1,21 +1,21 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "Sunday Nov 29 looks wet: the NWS forecast (last updated Nov 25) gave about 70% rain with a high near 72, then cooler and drier Monday through Wednesday. Rain is not listed for the Dec 4 to 6 weekend yet. Indoor picks: A Christmas Carol and the Tomlin and Kenny G concerts at the Saenger. Outdoor picks: the Snowball Derby, Flora-Bama Santa Drop and Surfin' Santa.",
+  "weekend_note": "The NWS forecast (last updated Nov 28) is dry and sunny Tuesday and Wednesday, highs in the 60s, warming to the low 70s Thursday. It gives about a 60% chance of showers and possible thunderstorms Friday Dec 4, so Friday's Tomlin concert at the Saenger is the indoor pick. Kenny G on Saturday is indoors too. The Snowball Derby runs Dec 3 to 6. Rain odds for Dec 5 and 6 were not in that forecast.",
   "weather": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-03",
       "hi": 72,
-      "lo": 55,
-      "rain": 70
+      "lo": 66,
+      "rain": 30
     }
   ],
   "picks": [
     "xmascarol",
-    "derby",
+    "smokymtn",
+    "samfish",
     "tomlin",
-    "kennyg",
-    "santadrop",
-    "surfin"
+    "derby",
+    "kennyg"
   ],
   "weekly": [
     {
@@ -66,43 +66,6 @@
       "note": "Holiday lights along Palafox continue through the season after the Nov 4 kickoff; hours not listed, so see the event page.",
       "src": "https://pensacolabeach.com/november-events-in-pensacola/",
       "end": "2026-12-31"
-    },
-    {
-      "id": "alabamasq",
-      "date": "2026-11-29",
-      "title": "Christmas Market in Alabama Square",
-      "time": "12 to 5 PM",
-      "t": "12:00",
-      "place": "Alabama Square, North Hill",
-      "area": "downtown",
-      "section": "free",
-      "free": true,
-      "note": "Local shopping, food and music; free.",
-      "src": "https://pensacolabeach.com/november-events-in-pensacola/"
-    },
-    {
-      "id": "northhill",
-      "date": "2026-11-29",
-      "title": "North Hill Tour of Homes",
-      "time": "12 to 5 PM",
-      "t": "12:00",
-      "place": "North Hill Historic District",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Docent-led tour of six historic homes with a free trolley between stops, alongside the Christmas Market at Alabama Square (401 W Gonzalez St). Tickets are sold online at historicnorthhill.com; the early-bird price on the page ended Aug 31 and no later price is listed.",
-      "src": "https://www.visitpensacola.com/events/north-hill-tour-of-homes/"
-    },
-    {
-      "id": "uwffsu",
-      "date": "2026-11-29",
-      "title": "UWF vs. Florida State men's basketball",
-      "time": "See event page",
-      "t": "15:00",
-      "place": "Pensacola Bay Center, 201 E Gregory St",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Listed on the downtown calendar for Nov 29.",
-      "src": "https://downtownpensacola.com/events"
     },
     {
       "id": "xmascarol",
@@ -784,5 +747,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Partial refresh Sunday, Nov 29. Event listings were rechecked on Visit Pensacola, the Saenger, PensacolaBeach.com, a concert aggregator, Historic Pensacola and a local realtor's holiday guide. Downtown Pensacola, Must Do Pensacola, WEAR, Local Pulse, City of Pensacola and NorthEscambia could not be fetched, so restaurant statuses are carried over from earlier runs, nothing was found for Gonzalez or north Escambia, and most news items are older. The NWS forecast was last updated Nov 25 and covers only through Dec 2, so only today's weather is shown. The generated time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Partial refresh Monday, Nov 30. Past events were dropped and the picks and weekend note were reset. The forecast page from the NWS was readable but last updated Nov 28, and it did not state rain odds for most days, so only Dec 3 is shown. Visit Pensacola, the Saenger, Must Do Pensacola, Local Pulse and NorthEscambia events could not be read, and the PensacolaBeach.com holiday page appeared to be last year's lineup, so no new events, restaurant changes or news were added. Restaurants and news are carried over from earlier runs and may be dated, and nothing new was found for Gonzalez or north Escambia. The generated time was left unchanged on purpose so the stale-data warning shows."
 }
