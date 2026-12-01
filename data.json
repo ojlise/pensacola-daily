@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "The NWS forecast (last updated Nov 28) is dry and sunny Tuesday and Wednesday, highs in the 60s, warming to the low 70s Thursday. It gives about a 60% chance of showers and possible thunderstorms Friday Dec 4, so Friday's Tomlin concert at the Saenger is the indoor pick. Kenny G on Saturday is indoors too. The Snowball Derby runs Dec 3 to 6. Rain odds for Dec 5 and 6 were not in that forecast.",
+  "weekend_note": "Tonight's Smoky Mountain Christmas Carol and Wednesday's Samantha Fish show are indoors. Snowball Derby week starts Dec 3 and Winterfest opens Dec 4. The NWS forecast (last updated Nov 28) had about a 60% chance of showers Friday Dec 4, so Tomlin at the Saenger is the indoor pick that night. Rain odds for Dec 5 and 6 were not available.",
   "weather": [
     {
       "date": "2026-12-03",
@@ -10,11 +10,11 @@
     }
   ],
   "picks": [
-    "xmascarol",
     "smokymtn",
     "samfish",
-    "tomlin",
     "derby",
+    "tomlin",
+    "winterfest",
     "kennyg"
   ],
   "weekly": [
@@ -42,19 +42,6 @@
   ],
   "events": [
     {
-      "id": "zipline",
-      "date": "2026-11-02",
-      "end": "2026-11-30",
-      "title": "Fall Foliage Zipline Tours",
-      "time": "See event page",
-      "t": "10:00",
-      "place": "Adventures Unlimited, 8974 Tomahawk Landing Rd, Milton",
-      "area": "elsewhere",
-      "section": "seasonal",
-      "note": "Canopy zipline tours through Nov 30, with camping, cabins and Coldwater Creek paddling.",
-      "src": "https://www.yahoo.com/entertainment/music/articles/great-gulfcoast-arts-greek-fest-100221202.html"
-    },
-    {
       "id": "firstcity",
       "date": "2026-11-04",
       "title": "First City Lights Festival",
@@ -66,18 +53,6 @@
       "note": "Holiday lights along Palafox continue through the season after the Nov 4 kickoff; hours not listed, so see the event page.",
       "src": "https://pensacolabeach.com/november-events-in-pensacola/",
       "end": "2026-12-31"
-    },
-    {
-      "id": "xmascarol",
-      "date": "2026-11-30",
-      "title": "Charles Dickens' A Christmas Carol at the Saenger",
-      "time": "7:30 PM",
-      "t": "19:30",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Stage production at the Saenger; price not listed.",
-      "src": "https://www.pensacolasaenger.com/events/"
     },
     {
       "id": "smokymtn",
@@ -149,13 +124,13 @@
     {
       "id": "winterfest",
       "title": "Winterfest",
-      "time": "Free Christmas Special on event nights; tours and photos are ticketed. See event page for times",
+      "time": "5 to 8 PM on Dec 4 (listing); other nights see event page",
       "t": "17:00",
-      "place": "Downtown Pensacola",
+      "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
       "area": "downtown",
       "section": "seasonal",
-      "note": "Winterfest nights run through Dec 24 downtown: free Christmas Special on event nights; trolley tours and photos with Santa or the Grinch are ticketed. Event page lists no times.",
-      "src": "https://www.visitpensacola.com/events/signature-events/winterfest/",
+      "note": "Winterfest runs Black Friday to Christmas Eve. Visit Pensacola says the stage show is free and starts every 30 minutes; Santa and Grinch photos need a reservation. No prices listed.",
+      "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
         "2026-12-04",
         "2026-12-05",
@@ -747,5 +722,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Partial refresh Monday, Nov 30. Past events were dropped and the picks and weekend note were reset. The forecast page from the NWS was readable but last updated Nov 28, and it did not state rain odds for most days, so only Dec 3 is shown. Visit Pensacola, the Saenger, Must Do Pensacola, Local Pulse and NorthEscambia events could not be read, and the PensacolaBeach.com holiday page appeared to be last year's lineup, so no new events, restaurant changes or news were added. Restaurants and news are carried over from earlier runs and may be dated, and nothing new was found for Gonzalez or north Escambia. The generated time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Limited refresh Tuesday, Dec 1. Past events were dropped, picks and the weekend note were reset, and the Winterfest details were updated from Visit Pensacola. The other sites (Local Pulse, WEAR, Must Do Pensacola, NorthEscambia, the NWS forecast page) were blocked this run. The one weather page that loaded showed dates that did not match this week, so it was not used and the forecast is carried over from the Nov 28 NWS read. Restaurants and news are carried over from earlier runs and may be dated. Nothing new was found for Gonzalez or north Escambia. The generated time was left unchanged on purpose so the stale-data warning shows."
 }
