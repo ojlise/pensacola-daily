@@ -1,21 +1,33 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "Tonight's Smoky Mountain Christmas Carol and Wednesday's Samantha Fish show are indoors. Snowball Derby week starts Dec 3 and Winterfest opens Dec 4. The NWS forecast (last updated Nov 28) had about a 60% chance of showers Friday Dec 4, so Tomlin at the Saenger is the indoor pick that night. Rain odds for Dec 5 and 6 were not available.",
+  "weekend_note": "Samantha Fish plays tonight (Dec 2). Snowball Derby week starts Dec 3 and Winterfest opens Dec 4. The NWS forecast (last updated Nov 30) showed about 80% rain Friday Dec 4, so Tomlin at the Saenger and the Jacob Marley dinner are the indoor options that night; Sunday Dec 6 had about 40% showers, which could affect the Surfin' Santa parade. Saturday's rain chance was not listed.",
   "weather": [
     {
       "date": "2026-12-03",
       "hi": 72,
+      "lo": 67,
+      "rain": 20
+    },
+    {
+      "date": "2026-12-04",
+      "hi": 75,
       "lo": 66,
-      "rain": 30
+      "rain": 80
+    },
+    {
+      "date": "2026-12-06",
+      "hi": 73,
+      "lo": 62,
+      "rain": 40
     }
   ],
   "picks": [
-    "smokymtn",
     "samfish",
     "derby",
     "tomlin",
     "winterfest",
-    "kennyg"
+    "kennyg",
+    "santadrop"
   ],
   "weekly": [
     {
@@ -53,18 +65,6 @@
       "note": "Holiday lights along Palafox continue through the season after the Nov 4 kickoff; hours not listed, so see the event page.",
       "src": "https://pensacolabeach.com/november-events-in-pensacola/",
       "end": "2026-12-31"
-    },
-    {
-      "id": "smokymtn",
-      "date": "2026-12-01",
-      "title": "Dolly Parton's Smoky Mountain Christmas Carol",
-      "time": "7:30 PM",
-      "t": "19:30",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Touring holiday show at the Saenger.",
-      "src": "https://www.pensacolasaenger.com/events/"
     },
     {
       "id": "samfish",
@@ -722,5 +722,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Limited refresh Tuesday, Dec 1. Past events were dropped, picks and the weekend note were reset, and the Winterfest details were updated from Visit Pensacola. The other sites (Local Pulse, WEAR, Must Do Pensacola, NorthEscambia, the NWS forecast page) were blocked this run. The one weather page that loaded showed dates that did not match this week, so it was not used and the forecast is carried over from the Nov 28 NWS read. Restaurants and news are carried over from earlier runs and may be dated. Nothing new was found for Gonzalez or north Escambia. The generated time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Limited refresh Wednesday, Dec 2. Past events were dropped and picks reset. Nearly every research page (Local Pulse, WEAR, WUWF, Must Do Pensacola, Saenger, Downtown Pensacola, NorthEscambia) was refused by the fetch tool, so no new events, restaurants or news were verified; those sections are carried over and may be dated. The only page read was the NWS Pensacola forecast, last updated Nov 30, so the weather is two days old. Nothing new was found for Gonzalez or north Escambia. The generated time was left unchanged on purpose so the stale-data warning shows."
 }
