@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "Samantha Fish plays tonight (Dec 2). Snowball Derby week starts Dec 3 and Winterfest opens Dec 4. The NWS forecast (last updated Nov 30) showed about 80% rain Friday Dec 4, so Tomlin at the Saenger and the Jacob Marley dinner are the indoor options that night; Sunday Dec 6 had about 40% showers, which could affect the Surfin' Santa parade. Saturday's rain chance was not listed.",
+  "weekend_note": "Snowball Derby week runs through Dec 6 and Winterfest opens Dec 4. The NWS forecast (last updated Nov 30, so possibly stale) showed about 80% rain Friday Dec 4, so Tomlin at the Saenger and El Mesías are indoor options that night. Saturday looked partly sunny near 74; Sunday Dec 6 had about 40% showers, which could affect the Surfin' Santa parade.",
   "weather": [
     {
       "date": "2026-12-03",
@@ -22,9 +22,9 @@
     }
   ],
   "picks": [
-    "samfish",
     "derby",
     "tomlin",
+    "elmesias",
     "winterfest",
     "kennyg",
     "santadrop"
@@ -67,18 +67,6 @@
       "end": "2026-12-31"
     },
     {
-      "id": "samfish",
-      "date": "2026-12-02",
-      "title": "Samantha Fish with Cedric Burnside",
-      "time": "7 PM",
-      "t": "19:00",
-      "place": "Vinyl Music Hall, 2 S Palafox St",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Blues concert, per a third-party concert calendar.",
-      "src": "https://pensacolaflconcerts.com/december/"
-    },
-    {
       "id": "rooftop",
       "dates": [
         "2026-12-03",
@@ -108,6 +96,21 @@
       "section": "entertainment",
       "note": "Major short-track racing week.",
       "src": "https://www.visitpensacola.com/events/signature-events/"
+    },
+    {
+      "id": "elmesias",
+      "dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "title": "El Mesías (Choral Society of Pensacola)",
+      "time": "Fri 7:30 PM; Sat noon",
+      "t": "19:30",
+      "place": "Cathedral of the Sacred Heart, 1212 E Moreno St",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "The Christmas portion of Handel's Messiah sung in Spanish, with four soloists. Price not listed; see ticket page.",
+      "src": "https://weartv.com/features/community-calendar/handels-masterpiece-in-a-unique-spanish-language-presentation-of-el-mesias-dec-4-5"
     },
     {
       "id": "croce",
@@ -722,5 +725,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Limited refresh Wednesday, Dec 2. Past events were dropped and picks reset. Nearly every research page (Local Pulse, WEAR, WUWF, Must Do Pensacola, Saenger, Downtown Pensacola, NorthEscambia) was refused by the fetch tool, so no new events, restaurants or news were verified; those sections are carried over and may be dated. The only page read was the NWS Pensacola forecast, last updated Nov 30, so the weather is two days old. Nothing new was found for Gonzalez or north Escambia. The generated time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Partial refresh Thursday, Dec 3. Verified this run: El Mesías (WEAR calendar), Winterfest dates (Visit Pensacola) and the NWS Pensacola forecast, which was last updated Nov 30 and may be stale. News sites and NorthEscambia were refused by the fetch tool, so news and restaurants are carried over unverified and nothing new was found for Gonzalez or north Escambia. The pensacolabeach.com holiday list conflicts with other sources on several dates, so those items were not added. Generated time left unchanged on purpose so the stale-data warning shows."
 }
