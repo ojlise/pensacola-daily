@@ -1,18 +1,18 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "Snowball Derby week runs through Dec 6 and Winterfest opens Dec 4. The NWS forecast (last updated Nov 30, so possibly stale) showed about 80% rain Friday Dec 4, so Tomlin at the Saenger and El Mesías are indoor options that night. Saturday looked partly sunny near 74; Sunday Dec 6 had about 40% showers, which could affect the Surfin' Santa parade.",
+  "weekend_note": "Forecast data is from the NWS page last updated Nov 30, so it may be stale. It showed about 80% rain Friday Dec 4 (Tomlin at the Saenger and El Mesías are indoor options), partly sunny near 74 Saturday, and about 40% showers Sunday Dec 6, which could affect the Surfin' Santa parade.",
   "weather": [
-    {
-      "date": "2026-12-03",
-      "hi": 72,
-      "lo": 67,
-      "rain": 20
-    },
     {
       "date": "2026-12-04",
       "hi": 75,
       "lo": 66,
       "rain": 80
+    },
+    {
+      "date": "2026-12-05",
+      "hi": 74,
+      "lo": 62,
+      "rain": 0
     },
     {
       "date": "2026-12-06",
@@ -69,7 +69,6 @@
     {
       "id": "rooftop",
       "dates": [
-        "2026-12-03",
         "2026-12-10",
         "2026-12-17",
         "2026-12-24",
@@ -111,18 +110,6 @@
       "section": "entertainment",
       "note": "The Christmas portion of Handel's Messiah sung in Spanish, with four soloists. Price not listed; see ticket page.",
       "src": "https://weartv.com/features/community-calendar/handels-masterpiece-in-a-unique-spanish-language-presentation-of-el-mesias-dec-4-5"
-    },
-    {
-      "id": "croce",
-      "date": "2026-12-03",
-      "title": "A.J. Croce: Croce Plays Croce",
-      "time": "8 PM",
-      "t": "20:00",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Concert at the Saenger.",
-      "src": "https://www.pensacolasaenger.com/events/"
     },
     {
       "id": "winterfest",
@@ -403,6 +390,30 @@
       "section": "seasonal",
       "note": "$20 cash with a T-shirt included, per a local holiday guide.",
       "src": "https://www.bestrealtorsinpensacola.com/blog/2026/11/17/christmas-in-pensacola-2026-events-bars-brunches"
+    },
+    {
+      "id": "xmasfarm",
+      "date": "2026-12-05",
+      "title": "Christmas on the Farm & Customer Appreciation Day",
+      "time": "11 AM to 5 PM; live music about noon to 4",
+      "t": "11:00",
+      "place": "9280 Gibson Rd, Molino",
+      "area": "elsewhere",
+      "section": "seasonal",
+      "note": "Farm holiday day with food, live music, animal meet-and-greet and ornament decorating. Price not listed.",
+      "src": "https://allevents.in/molino/christmas-on-the-farm-and-customer-appreciation-day/200031016715712"
+    },
+    {
+      "id": "molinoparade",
+      "date": "2026-12-12",
+      "title": "Molino Christmas Parade",
+      "time": "Line-up 10 AM, parade about 11 AM; family fun day 12 to 2 PM (separate listing)",
+      "t": "11:00",
+      "place": "Starts at 4325 Crabtree Church Rd, Molino; family day at Don Sutton Ballpark",
+      "area": "elsewhere",
+      "section": "seasonal",
+      "note": "Community parade with floats, then family activities. Two listings give slightly different details; see event page.",
+      "src": "https://allevents.in/molino/molino-christmas-parade/200031053536532"
     }
   ],
   "restaurants": [
@@ -725,5 +736,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Partial refresh Thursday, Dec 3. Verified this run: El Mesías (WEAR calendar), Winterfest dates (Visit Pensacola) and the NWS Pensacola forecast, which was last updated Nov 30 and may be stale. News sites and NorthEscambia were refused by the fetch tool, so news and restaurants are carried over unverified and nothing new was found for Gonzalez or north Escambia. The pensacolabeach.com holiday list conflicts with other sources on several dates, so those items were not added. Generated time left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Limited refresh Friday, Dec 4. Most page fetches (event calendars, news sites, NorthEscambia, restaurant news) were blocked this run, so events, restaurants and news are carried over from earlier runs and not re-verified, except two Molino events from allevents.in. Weather is from the NWS page last updated Nov 30 and covers only Dec 4 to 6; Saturday rain chance was not given, so 0 is a placeholder. Nothing new found for Gonzalez. Generated time left unchanged on purpose so the stale-data warning shows."
 }
