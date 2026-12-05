@@ -1,13 +1,7 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "Forecast data is from the NWS page last updated Nov 30, so it may be stale. It showed about 80% rain Friday Dec 4 (Tomlin at the Saenger and El Mesías are indoor options), partly sunny near 74 Saturday, and about 40% showers Sunday Dec 6, which could affect the Surfin' Santa parade.",
+  "weekend_note": "Forecast is from an NWS page last updated Nov 30, so treat it as stale: partly sunny near 74 Saturday, and about a 40% chance of showers Sunday Dec 6 with a high near 73, which could affect the Surfin' Santa parade. Indoor options: El Mesías (Sat noon) and Kenny G at the Saenger (Sat 7:30 PM).",
   "weather": [
-    {
-      "date": "2026-12-04",
-      "hi": 75,
-      "lo": 66,
-      "rain": 80
-    },
     {
       "date": "2026-12-05",
       "hi": 74,
@@ -23,11 +17,11 @@
   ],
   "picks": [
     "derby",
-    "tomlin",
     "elmesias",
-    "winterfest",
+    "pancakes",
     "kennyg",
-    "santadrop"
+    "santadrop",
+    "surfin"
   ],
   "weekly": [
     {
@@ -99,12 +93,11 @@
     {
       "id": "elmesias",
       "dates": [
-        "2026-12-04",
         "2026-12-05"
       ],
       "title": "El Mesías (Choral Society of Pensacola)",
-      "time": "Fri 7:30 PM; Sat noon",
-      "t": "19:30",
+      "time": "Sat noon",
+      "t": "12:00",
       "place": "Cathedral of the Sacred Heart, 1212 E Moreno St",
       "area": "downtown",
       "section": "entertainment",
@@ -114,7 +107,7 @@
     {
       "id": "winterfest",
       "title": "Winterfest",
-      "time": "5 to 8 PM on Dec 4 (listing); other nights see event page",
+      "time": "See event page (a Dec 4 listing showed 5 to 8 PM)",
       "t": "17:00",
       "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
       "area": "downtown",
@@ -122,7 +115,6 @@
       "note": "Winterfest runs Black Friday to Christmas Eve. Visit Pensacola says the stage show is free and starts every 30 minutes; Santa and Grinch photos need a reservation. No prices listed.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-11",
         "2026-12-13",
@@ -134,30 +126,6 @@
         "2026-12-23",
         "2026-12-24"
       ]
-    },
-    {
-      "id": "tomlin",
-      "date": "2026-12-04",
-      "title": "Christmas with Chris Tomlin: Good News of Great Joy Tour",
-      "time": "7 PM",
-      "t": "19:00",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Holiday concert at the Saenger.",
-      "src": "https://www.pensacolasaenger.com/events/"
-    },
-    {
-      "id": "mystery",
-      "date": "2026-12-04",
-      "title": "Who Killed Jacob Marley? Murder Mystery Dinner",
-      "time": "Doors 6:30 PM, mystery starts 7 PM",
-      "t": "18:30",
-      "place": "Museum of Commerce, 201 E Zaragoza St",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Ages 21+. $65 per person, $60 for Historic Trust members.",
-      "src": "https://historicpensacola.org/plan-your-visit/calendar-of-events/"
     },
     {
       "id": "flyers",
@@ -736,5 +704,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Limited refresh Friday, Dec 4. Most page fetches (event calendars, news sites, NorthEscambia, restaurant news) were blocked this run, so events, restaurants and news are carried over from earlier runs and not re-verified, except two Molino events from allevents.in. Weather is from the NWS page last updated Nov 30 and covers only Dec 4 to 6; Saturday rain chance was not given, so 0 is a placeholder. Nothing new found for Gonzalez. Generated time left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Limited refresh Saturday, Dec 5. Fetches of event calendars, news sites and NorthEscambia were refused again this run, so events, restaurants and news are carried over from earlier runs and not re-verified; only past events were dropped. Weather is from the NWS page last updated Nov 30 and covers only Dec 5 to 6; Saturday's rain chance was not given, so 0 is a placeholder. News items are dated mid-to-late November or older. Nothing new found for Gonzalez. Generated time left unchanged on purpose so the stale-data warning shows."
 }
