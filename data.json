@@ -1,13 +1,7 @@
 {
   "generated": "2026-11-19T02:59:55-06:00",
-  "weekend_note": "Forecast is from an NWS page last updated Nov 30, so treat it as stale: partly sunny near 74 Saturday, and about a 40% chance of showers Sunday Dec 6 with a high near 73, which could affect the Surfin' Santa parade. Indoor options: El Mesías (Sat noon) and Kenny G at the Saenger (Sat 7:30 PM).",
+  "weekend_note": "Today (Sun Dec 6) the Snowball Derby wraps up at Five Flags Speedway and the free Surfin' Santa parade rolls on Pensacola Beach at 2 PM; the last NWS page I could read (updated Nov 30, so stale) showed about a 40% chance of showers today. Next weekend: Jeff Dunham at the Bay Center Fri Dec 11 (indoors), Christmas on the Coast at the Saenger Dec 11 to 13 (indoors), and the Christmas Parade downtown Sat Dec 12 at 5:30 PM. No reliable forecast for that weekend yet.",
   "weather": [
-    {
-      "date": "2026-12-05",
-      "hi": 74,
-      "lo": 62,
-      "rain": 0
-    },
     {
       "date": "2026-12-06",
       "hi": 73,
@@ -17,11 +11,11 @@
   ],
   "picks": [
     "derby",
-    "elmesias",
-    "pancakes",
-    "kennyg",
-    "santadrop",
-    "surfin"
+    "surfin",
+    "dunham",
+    "christmascoast",
+    "xmasparade",
+    "gingerbread"
   ],
   "weekly": [
     {
@@ -91,20 +85,6 @@
       "src": "https://www.visitpensacola.com/events/signature-events/"
     },
     {
-      "id": "elmesias",
-      "dates": [
-        "2026-12-05"
-      ],
-      "title": "El Mesías (Choral Society of Pensacola)",
-      "time": "Sat noon",
-      "t": "12:00",
-      "place": "Cathedral of the Sacred Heart, 1212 E Moreno St",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "The Christmas portion of Handel's Messiah sung in Spanish, with four soloists. Price not listed; see ticket page.",
-      "src": "https://weartv.com/features/community-calendar/handels-masterpiece-in-a-unique-spanish-language-presentation-of-el-mesias-dec-4-5"
-    },
-    {
       "id": "winterfest",
       "title": "Winterfest",
       "time": "See event page (a Dec 4 listing showed 5 to 8 PM)",
@@ -115,7 +95,6 @@
       "note": "Winterfest runs Black Friday to Christmas Eve. Visit Pensacola says the stage show is free and starts every 30 minutes; Santa and Grinch photos need a reservation. No prices listed.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-05",
         "2026-12-11",
         "2026-12-13",
         "2026-12-18",
@@ -130,7 +109,6 @@
     {
       "id": "flyers",
       "dates": [
-        "2026-12-05",
         "2026-12-19",
         "2026-12-23",
         "2026-12-26",
@@ -144,42 +122,6 @@
       "section": "entertainment",
       "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-november-2026",
       "note": "Dec 5 and later dates come from Downtown Pensacola's calendar (not re-checked tonight); confirm opponents on the team site."
-    },
-    {
-      "id": "santadrop",
-      "date": "2026-12-05",
-      "title": "Flora-Bama Santa Drop",
-      "time": "See event page",
-      "t": "12:00",
-      "place": "Flora-Bama beach, Perdido Key",
-      "area": "beaches",
-      "section": "seasonal",
-      "note": "Santa skydives in, with kids' crafts, games, live music and a Toys for Tots donation drive.",
-      "src": "https://beachguide.com/perdido-key/events"
-    },
-    {
-      "id": "kennyg",
-      "date": "2026-12-05",
-      "title": "Kenny G: The Miracles Holiday and Hits Tour",
-      "time": "7:30 PM",
-      "t": "19:30",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Holiday-season concert at the Saenger.",
-      "src": "https://www.pensacolasaenger.com/events/"
-    },
-    {
-      "id": "pancakes",
-      "date": "2026-12-05",
-      "title": "Pancakes with Santa & Holiday Market",
-      "time": "8 to 11 AM",
-      "t": "08:00",
-      "place": "See event page (Gulf Coast Kid's House and Cordova Rotary)",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Pancake breakfast $10 per person (kids 3 and under free), Santa photos, cookie walks and a holiday market.",
-      "src": "https://localpulse.com/2026/11/pancakes-with-santa-holiday-market-presented-by-gulf-coast-kids-house-and-cordova-rotary/"
     },
     {
       "id": "surfin",
@@ -358,18 +300,6 @@
       "section": "seasonal",
       "note": "$20 cash with a T-shirt included, per a local holiday guide.",
       "src": "https://www.bestrealtorsinpensacola.com/blog/2026/11/17/christmas-in-pensacola-2026-events-bars-brunches"
-    },
-    {
-      "id": "xmasfarm",
-      "date": "2026-12-05",
-      "title": "Christmas on the Farm & Customer Appreciation Day",
-      "time": "11 AM to 5 PM; live music about noon to 4",
-      "t": "11:00",
-      "place": "9280 Gibson Rd, Molino",
-      "area": "elsewhere",
-      "section": "seasonal",
-      "note": "Farm holiday day with food, live music, animal meet-and-greet and ornament decorating. Price not listed.",
-      "src": "https://allevents.in/molino/christmas-on-the-farm-and-customer-appreciation-day/200031016715712"
     },
     {
       "id": "molinoparade",
@@ -704,5 +634,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Limited refresh Saturday, Dec 5. Fetches of event calendars, news sites and NorthEscambia were refused again this run, so events, restaurants and news are carried over from earlier runs and not re-verified; only past events were dropped. Weather is from the NWS page last updated Nov 30 and covers only Dec 5 to 6; Saturday's rain chance was not given, so 0 is a placeholder. News items are dated mid-to-late November or older. Nothing new found for Gonzalez. Generated time left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Limited refresh Sunday, Dec 6. Event calendars, news sites, Must Do Pensacola and NorthEscambia fetches were refused again, so events, restaurants and news are carried over from earlier runs and not re-verified; only past events and dates were dropped and picks updated. A weather.com page that did load had mismatched dates and unusually warm numbers, so it was not used; weather is still the stale NWS Nov 30 page for Dec 6 only. News items are dated mid-to-late November or older. Nothing new found for Gonzalez. Generated time left unchanged on purpose so the stale-data warning shows."
 }
