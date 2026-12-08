@@ -1,54 +1,54 @@
 {
   "generated": "2026-12-07T21:23:50-06:00",
-  "weekend_note": "Rain looks likely Wed Dec 9 (AccuWeather 91%, WeatherBug 70%). Fri Dec 11 is dry and cool, Sat Dec 12 mostly dry (AccuWeather 10%, though WeatherBug showed 50% overnight), and Sun Dec 13 is the wet day (61% to 80%). Indoor picks: Jeff Dunham at the Bay Center Fri 7 PM and Christmas on the Coast at the Saenger. Outdoor: the Christmas Parade Sat 5:30 PM, Gingerbread House Competition Sat, Santa photos on the Pensacola Beach boardwalk Sat, and Winterfest Fri.",
+  "weekend_note": "Wed Dec 9 looks wet (AccuWeather 91%, WeatherBug 70%). Fri Dec 11 is dry and cool. Sat Dec 12 is mostly dry on AccuWeather (14%), though WeatherBug showed 50% overnight. Sun Dec 13 is the wet day (82% to 80%). Indoor picks: Jeff Dunham at the Bay Center Fri 7 PM and Christmas on the Coast at the Saenger. Outdoor: the Christmas Parade Sat 5:30 PM, Gingerbread House Competition Sat, Santa photos on the Pensacola Beach boardwalk Sat, and Winterfest Fri.",
   "weather": [
-    {
-      "date": "2026-12-07",
-      "hi": 70,
-      "lo": 47,
-      "rain": 2
-    },
     {
       "date": "2026-12-08",
       "hi": 66,
-      "lo": 46,
-      "rain": 4
+      "lo": 50,
+      "rain": 17
     },
     {
       "date": "2026-12-09",
-      "hi": 59,
+      "hi": 63,
       "lo": 49,
       "rain": 91
     },
     {
       "date": "2026-12-10",
-      "hi": 63,
-      "lo": 40,
-      "rain": 14
+      "hi": 60,
+      "lo": 43,
+      "rain": 11
     },
     {
       "date": "2026-12-11",
       "hi": 60,
-      "lo": 41,
-      "rain": 1
+      "lo": 44,
+      "rain": 4
     },
     {
       "date": "2026-12-12",
       "hi": 65,
       "lo": 57,
-      "rain": 10
+      "rain": 14
     },
     {
       "date": "2026-12-13",
-      "hi": 65,
-      "lo": 50,
-      "rain": 61
+      "hi": 68,
+      "lo": 53,
+      "rain": 82
     },
     {
       "date": "2026-12-14",
-      "hi": 67,
+      "hi": 66,
+      "lo": 46,
+      "rain": 6
+    },
+    {
+      "date": "2026-12-15",
+      "hi": 63,
       "lo": 48,
-      "rain": 2
+      "rain": 40
     }
   ],
   "picks": [
@@ -805,5 +805,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Refreshed Mon Dec 7. Read: Downtown Pensacola calendar, Visit Pensacola (Winterfest), Saenger, PensacolaBeach.com December events, a third-party concert guide, AccuWeather and WeatherBug, WEAR, Local Pulse and Must Do Pensacola. Weather uses AccuWeather; WeatherBug disagreed on Dec 12 to 13 rain, and the NWS copy was stale. Many listings give no start time or price, shown as 'See event page'. Gonzalez/north county was thin: NorthEscambia's events page held only old items, so only the Molino parade carries over. News items come from headline pages and were not opened individually. Restaurant 'soon' items were not re-checked this run. Dec 13 North Hill Luminary Night was not re-verified."
+  "coverage_note": "PARTIAL refresh Tue Dec 8: only weather loaded (AccuWeather page copy from Dec 6 and a fresher WeatherBug copy; WeatherBug runs wetter on Dec 14, about 40% vs 6%). Event, restaurant, news and NorthEscambia pages were blocked by fetch permissions, so those sections carry over unchanged from Dec 7 and were not re-verified; no events had ended. Gonzalez/north county remains thin. The 'generated' time was left unchanged on purpose so the stale-data warning shows."
 }
