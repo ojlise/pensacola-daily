@@ -1,53 +1,29 @@
 {
   "generated": "2026-12-07T21:23:50-06:00",
-  "weekend_note": "Wed Dec 9 looks wet (AccuWeather 91%, WeatherBug 70%). Fri Dec 11 is dry and cool. Sat Dec 12 is mostly dry on AccuWeather (14%), though WeatherBug showed 50% overnight. Sun Dec 13 is the wet day (82% to 80%). Indoor picks: Jeff Dunham at the Bay Center Fri 7 PM and Christmas on the Coast at the Saenger. Outdoor: the Christmas Parade Sat 5:30 PM, Gingerbread House Competition Sat, Santa photos on the Pensacola Beach boardwalk Sat, and Winterfest Fri.",
+  "weekend_note": "Fri Dec 11 is dry and cool. Sat Dec 12 starts mostly dry (about 20% by day) but rain builds to about 90% overnight, so the 5:30 PM Christmas Parade and the boardwalk Santa photos carry rain risk. Sun Dec 13 looks wet (near 100%). Indoor picks: Jeff Dunham at the Bay Center Fri 7 PM and Christmas on the Coast at the Saenger. Outdoor: Winterfest Fri, the parade and Gingerbread House Competition Sat.",
   "weather": [
     {
-      "date": "2026-12-08",
-      "hi": 66,
-      "lo": 50,
-      "rain": 17
-    },
-    {
-      "date": "2026-12-09",
-      "hi": 63,
-      "lo": 49,
-      "rain": 91
-    },
-    {
-      "date": "2026-12-10",
-      "hi": 60,
-      "lo": 43,
-      "rain": 11
-    },
-    {
       "date": "2026-12-11",
-      "hi": 60,
-      "lo": 44,
+      "hi": 58,
+      "lo": 45,
       "rain": 4
     },
     {
       "date": "2026-12-12",
       "hi": 65,
-      "lo": 57,
-      "rain": 14
+      "lo": 63,
+      "rain": 90
     },
     {
       "date": "2026-12-13",
-      "hi": 68,
-      "lo": 53,
-      "rain": 82
+      "hi": 73,
+      "lo": 64,
+      "rain": 100
     },
     {
       "date": "2026-12-14",
       "hi": 66,
-      "lo": 46,
-      "rain": 6
-    },
-    {
-      "date": "2026-12-15",
-      "hi": 63,
-      "lo": 48,
+      "lo": 39,
       "rain": 40
     }
   ],
@@ -805,5 +781,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "PARTIAL refresh Tue Dec 8: only weather loaded (AccuWeather page copy from Dec 6 and a fresher WeatherBug copy; WeatherBug runs wetter on Dec 14, about 40% vs 6%). Event, restaurant, news and NorthEscambia pages were blocked by fetch permissions, so those sections carry over unchanged from Dec 7 and were not re-verified; no events had ended. Gonzalez/north county remains thin. The 'generated' time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "PARTIAL refresh Fri Dec 11: only the forecast (WeatherBug stored copy from Dec 10, Dec 11 to 14 only; rain chance was not stated for Dec 11, so its 4% is carried over and later days were left out) and the Visit Pensacola Winterfest page were read, and both confirmed existing details. Downtown Pensacola, PensacolaBeach.com, WEAR, Local Pulse, Must Do Pensacola and NorthEscambia event/feature pages were blocked by fetch permissions, AccuWeather by robots rules, and NorthEscambia's news page was a Dec 2025 copy. Events, restaurants and news carry over unchanged from Dec 7 and were not re-verified; no events had ended. Gonzalez/north county remains thin. 'generated' was left unchanged on purpose so the stale-data warning shows."
 }
