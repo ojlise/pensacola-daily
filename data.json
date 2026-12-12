@@ -1,39 +1,45 @@
 {
   "generated": "2026-12-07T21:23:50-06:00",
-  "weekend_note": "Fri Dec 11 is dry and cool. Sat Dec 12 starts mostly dry (about 20% by day) but rain builds to about 90% overnight, so the 5:30 PM Christmas Parade and the boardwalk Santa photos carry rain risk. Sun Dec 13 looks wet (near 100%). Indoor picks: Jeff Dunham at the Bay Center Fri 7 PM and Christmas on the Coast at the Saenger. Outdoor: Winterfest Fri, the parade and Gingerbread House Competition Sat.",
+  "weekend_note": "Sat Dec 12 is mostly dry (NWS: 20% chance of showers after 3 PM), but rain moves in overnight and Sun Dec 13 looks wet (NWS shows 100%). Plan outdoor things like the Christmas Parade (Sat 5:30 PM) and the boardwalk Santa photos for Saturday. Next week's indoor picks: the Nutcracker at the Saenger (Dec 18 to 20), Gallery Night and the candlelight concerts.",
   "weather": [
     {
-      "date": "2026-12-11",
-      "hi": 58,
-      "lo": 45,
-      "rain": 4
-    },
-    {
       "date": "2026-12-12",
-      "hi": 65,
-      "lo": 63,
-      "rain": 90
+      "hi": 66,
+      "lo": 59,
+      "rain": 20
     },
     {
       "date": "2026-12-13",
-      "hi": 73,
-      "lo": 64,
+      "hi": 70,
+      "lo": 61,
       "rain": 100
     },
     {
       "date": "2026-12-14",
-      "hi": 66,
-      "lo": 39,
+      "hi": 68,
+      "lo": 40,
       "rain": 40
+    },
+    {
+      "date": "2026-12-15",
+      "hi": 54,
+      "lo": 40,
+      "rain": 10
+    },
+    {
+      "date": "2026-12-16",
+      "hi": 57,
+      "lo": 45,
+      "rain": 10
     }
   ],
   "picks": [
+    "nutcracker",
+    "candlelight",
+    "gallerynight",
+    "whitetie",
     "xmasparade",
-    "dunham",
-    "christmascoast",
-    "gingerbread",
-    "boardwalk",
-    "winterfest"
+    "boardwalk"
   ],
   "weekly": [
     {
@@ -75,7 +81,6 @@
     {
       "id": "rooftop",
       "dates": [
-        "2026-12-10",
         "2026-12-17",
         "2026-12-24",
         "2026-12-31"
@@ -92,7 +97,7 @@
     {
       "id": "winterfest",
       "title": "Winterfest",
-      "time": "5 to 8 PM (Dec 11 listing); see event page for other nights",
+      "time": "5 to 8 PM (Dec 13 listing); see event page for other nights",
       "t": "17:00",
       "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
       "area": "downtown",
@@ -100,7 +105,6 @@
       "note": "Runs Dec 11, 13 and 18 to 24. Visit Pensacola says the stage show is free; Santa and Grinch photos need a reservation. No ticket prices listed.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-11",
         "2026-12-13",
         "2026-12-18",
         "2026-12-19",
@@ -112,44 +116,19 @@
       ]
     },
     {
-      "id": "dunham",
-      "date": "2026-12-11",
-      "title": "Jeff Dunham: Inappropriate Contact",
-      "time": "7 PM",
-      "t": "19:00",
-      "place": "Pensacola Bay Center, 201 E Gregory St",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Comedy tour stop at the Bay Center, per a third-party concert calendar.",
-      "src": "https://pensacolaflconcerts.com/december/"
-    },
-    {
       "id": "christmascoast",
       "dates": [
-        "2026-12-11",
         "2026-12-12",
         "2026-12-13"
       ],
       "title": "Pensacola Children's Chorus: Christmas on the Coast",
-      "time": "Fri 7:30 PM; Sat and Sun 2:30 PM",
+      "time": "Sat and Sun 2:30 PM",
       "t": "19:30",
       "place": "Saenger Theatre, downtown",
       "area": "downtown",
       "section": "seasonal",
       "note": "Fri 7:30 PM, Sat and Sun 2:30 PM, confirmed on the Saenger page. Ticket prices not shown there.",
       "src": "https://www.pensacolasaenger.com/events/"
-    },
-    {
-      "id": "jaiwolf",
-      "date": "2026-12-11",
-      "title": "Jai Wolf",
-      "time": "8 PM",
-      "t": "20:00",
-      "place": "Vinyl Music Hall, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Electronic show, per a third-party concert guide.",
-      "src": "https://pensacolaflconcerts.com/december/"
     },
     {
       "id": "gingerbread",
@@ -781,5 +760,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "PARTIAL refresh Fri Dec 11: only the forecast (WeatherBug stored copy from Dec 10, Dec 11 to 14 only; rain chance was not stated for Dec 11, so its 4% is carried over and later days were left out) and the Visit Pensacola Winterfest page were read, and both confirmed existing details. Downtown Pensacola, PensacolaBeach.com, WEAR, Local Pulse, Must Do Pensacola and NorthEscambia event/feature pages were blocked by fetch permissions, AccuWeather by robots rules, and NorthEscambia's news page was a Dec 2025 copy. Events, restaurants and news carry over unchanged from Dec 7 and were not re-verified; no events had ended. Gonzalez/north county remains thin. 'generated' was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "PARTIAL refresh Sat Dec 12: weather came from the NWS point forecast (Dec 11 update; days 5 and up omit rain percentages, so 10 is an estimate of 'low' and the forecast stops at Dec 16). Nutcracker and Winterfest details were re-read. News, restaurant and NorthEscambia pages were blocked by fetch permissions, so news and restaurants carry over unchanged and unverified. Past events and dates were dropped. Gonzalez/north county remains thin. 'generated' was left unchanged on purpose so the stale-data warning shows."
 }
