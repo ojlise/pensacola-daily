@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:weartv.com)",
+      "WebFetch(domain:northescambia.com)",
+      "WebFetch(domain:www.northescambia.com)",
+      "WebFetch(domain:pnj.com)",
+      "WebFetch(domain:www.pnj.com)",
+      "WebFetch(domain:wkrg.com)",
+      "WebFetch(domain:visitpensacola.com)",
+      "WebFetch(domain:www.visitpensacola.com)",
+      "WebFetch(domain:mustdopensacola.com)",
+      "WebFetch(domain:cityofpensacola.com)",
+      "WebFetch(domain:pensacolabeach.com)",
+      "WebFetch(domain:saengertheatre.com)",
+      "WebFetch(domain:forecast.weather.gov)"
+    ]
+  }
+}
