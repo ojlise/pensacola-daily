@@ -34,12 +34,12 @@
     }
   ],
   "picks": [
-    "nutcracker",
-    "candlelight",
-    "gallerynight",
-    "whitetie",
     "xmasparade",
-    "boardwalk"
+    "gingerbread",
+    "boardwalk",
+    "xmasmarket",
+    "nutcracker",
+    "pccLights"
   ],
   "weekly": [
     {
@@ -420,6 +420,44 @@
       "section": "entertainment",
       "note": "Comedy show listed on the downtown calendar; time not shown.",
       "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "pccLights",
+      "date": "2026-12-18",
+      "end": "2026-12-19",
+      "title": "Free Christmas Lights Drive-Thru at Pensacola Christian College",
+      "time": "See event page",
+      "t": "18:00",
+      "place": "Pensacola Christian College",
+      "area": "elsewhere",
+      "section": "free",
+      "free": true,
+      "note": "Headline lists Dec 18 and 19 and calls it free; hours not confirmed.",
+      "src": "https://www.mustdopensacola.com/news/pensacola-christian-college-christmas-lights-drive-thru-2026"
+    },
+    {
+      "id": "camellia",
+      "date": "2026-12-12",
+      "title": "88th Annual Camellia Flower Show and Plant Sales",
+      "time": "See event page",
+      "t": "09:00",
+      "place": "Uptown Pensacola",
+      "area": "elsewhere",
+      "section": "seasonal",
+      "note": "Listed on Visit Pensacola for Dec 12; time and venue details not shown in the listing.",
+      "src": "https://www.visitpensacola.com/events/88th-annual-camellia-flower-show-plant-sales/"
+    },
+    {
+      "id": "breakfastsanta",
+      "date": "2026-12-13",
+      "title": "Breakfast with Santa at Garden and Grain",
+      "time": "See event page",
+      "t": "09:00",
+      "place": "Downtown Pensacola",
+      "area": "downtown",
+      "section": "seasonal",
+      "note": "Listed on Visit Pensacola for Dec 13; time and price not shown.",
+      "src": "https://www.visitpensacola.com/events/garden-grain-hosts-breakfast-with-santa/"
     }
   ],
   "restaurants": [
@@ -624,46 +662,52 @@
   ],
   "news": [
     {
-      "title": "Florida 2026 bear hunt underway",
+      "title": "Arrest report details texts before Pensacola mother and son were shot",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/florida-2026-bear-hunt-underway",
-      "summary": "The state's 2026 bear hunt has started; only the headline was available, so details are not confirmed."
+      "url": "https://weartv.com/news/local/arrest-report-texts-sparked-argument-before-pensacola-mother-and-son-were-shot-dead",
+      "summary": "Arrest records describe a text exchange that came before the fatal shooting of a Pensacola mother and her son."
     },
     {
-      "title": "Naval Aviation Museum announces Golden Ticket Christmas event",
-      "source": "Local Pulse",
-      "url": "https://localpulse.com/2026/12/national-naval-aviation-museum-announces-golden-ticket-christmas-event/",
-      "summary": "The National Naval Aviation Museum announced a golden-ticket-themed Christmas event; dates and prices not confirmed."
-    },
-    {
-      "title": "15-year-old California racer wins Snowflake 125 at Five Flags Speedway",
+      "title": "Pensacola man charged in killing of woman and 10-year-old makes first court appearance",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/15-year-old-california-racer-wins-snowflake-125-at-five-flags-speedway-in-pensacola",
-      "summary": "A teenage driver from California took the Snowflake 125 at Five Flags over the weekend."
+      "url": "https://weartv.com/news/local/pensacola-man-charged-for-murder-of-woman-10-year-old-makes-first-video-court-appearance",
+      "summary": "The man charged in the double killing appeared by video for his first court hearing."
     },
     {
-      "title": "Victims remembered 7 years after NAS Pensacola attack",
+      "title": "Ace Hardware donates 150 Christmas trees to Studer Children's Hospital",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/will-never-be-forgotten-victims-remembered-7-years-after-nas-pensacola-terror-attack",
-      "summary": "The community marked seven years since the Dec 6, 2019 attack that killed three sailors."
+      "url": "https://weartv.com/news/local/ace-hardware-donates-150-christmas-trees-to-brighten-rooms-at-studer-childrens-hospital",
+      "summary": "The trees will decorate patient rooms at the Pensacola children's hospital."
     },
     {
-      "title": "Escambia sends Isaias debris mulch to landfill, raising reuse questions",
+      "title": "FPL team meets goal of 503 bike donations in Pensacola",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/escambia-county-sends-hurricane-isaias-debris-mulch-to-landfill-raising-reuse-questions",
-      "summary": "Most mulched storm debris is headed to a landfill because of FEMA tracking rules, which prompted questions about reusing it."
+      "url": "https://weartv.com/news/local/fpl-team-meets-goal-with-503-bike-donations-complete-with-helmets-in-pensacola",
+      "summary": "An FPL team reached its goal of donating 503 bicycles, each with a helmet."
     },
     {
-      "title": "Parents raise money to keep Gulf Breeze preschool from closing",
+      "title": "Milton High teacher named Santa Rosa Teacher of the Year",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/parents-raise-money-as-attempt-to-keep-gulf-breeze-preschool-from-closing",
-      "summary": "Families are fundraising to keep Community School Preschool open; it is at risk, not closed."
+      "url": "https://weartv.com/news/local/milton-high-teacher-dr-roxanna-ford-named-santa-rosa-teacher-of-the-year",
+      "summary": "Dr. Roxanna Ford of Milton High School received the county's top teaching honor."
     },
     {
-      "title": "Gulf Breeze ALDI opening",
-      "source": "Must Do Pensacola",
-      "url": "https://www.mustdopensacola.com/news/gulf-breeze-aldi-opening",
-      "summary": "A Gulf Breeze ALDI was slated to open Dec 3 with giveaways; the page did not confirm it happened."
+      "title": "Three arrested in November Milton-area shooting; one still wanted",
+      "source": "WEAR",
+      "url": "https://weartv.com/news/local/three-arrested-in-november-2025-milton-area-shooting-one-still-wanted-on-several-charges",
+      "summary": "Three men have been arrested over a November shooting near Milton, and a fourth is still being sought."
+    },
+    {
+      "title": "Escambia County approves $8 million to resurface 47 roads",
+      "source": "NorthEscambia.com",
+      "url": "https://www.northescambia.com/",
+      "summary": "The county commission approved about $8 million for resurfacing work on 47 roads. Listed on the NorthEscambia.com home page; article page not opened."
+    },
+    {
+      "title": "UWF and Escambia Westgate School start applied behavior analysis internships",
+      "source": "NorthEscambia.com",
+      "url": "https://www.northescambia.com/",
+      "summary": "The University of West Florida and Escambia Westgate School are partnering on hands-on internships. Listed on the NorthEscambia.com home page; article page not opened."
     }
   ],
   "sources": [
@@ -760,5 +804,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "PARTIAL refresh Sat Dec 12: weather came from the NWS point forecast (Dec 11 update; days 5 and up omit rain percentages, so 10 is an estimate of 'low' and the forecast stops at Dec 16). Nutcracker and Winterfest details were re-read. News, restaurant and NorthEscambia pages were blocked by fetch permissions, so news and restaurants carry over unchanged and unverified. Past events and dates were dropped. Gonzalez/north county remains thin. 'generated' was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Refresh Sat Dec 12: news (WEAR, NorthEscambia.com home page), Visit Pensacola, Must Do Pensacola and the NWS forecast were read after allowing those hosts. PNJ is blocked by the site itself. Visit Pensacola only showed Dec 12 and 13 (first 24 of about 1,000 listings), so events after Dec 14 carry over from earlier nights. NorthEscambia's events page is stale (2018 content) and no Gonzalez, Molino, Beulah or Cantonment events were found. No restaurant openings or closings were found, so restaurants are unchanged. Forecast covers Dec 12 to 16; rain 10 on Dec 15-16 is an estimate where NWS gave no percentage."
 }
