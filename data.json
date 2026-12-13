@@ -1,13 +1,7 @@
 {
   "generated": "2026-12-07T21:23:50-06:00",
-  "weekend_note": "Sat Dec 12 is mostly dry (NWS: 20% chance of showers after 3 PM), but rain moves in overnight and Sun Dec 13 looks wet (NWS shows 100%). Plan outdoor things like the Christmas Parade (Sat 5:30 PM) and the boardwalk Santa photos for Saturday. Next week's indoor picks: the Nutcracker at the Saenger (Dec 18 to 20), Gallery Night and the candlelight concerts.",
+  "weekend_note": "Forecast could not be refreshed overnight. The last NWS read showed Sun Dec 13 as wet, so lean on indoor picks: the Nutcracker at the Saenger (Dec 18 to 20) and Gallery Night (Dec 18). Winterfest, the Christmas Market and the boardwalk Santa photos are outdoors, so check the weather first.",
   "weather": [
-    {
-      "date": "2026-12-12",
-      "hi": 66,
-      "lo": 59,
-      "rain": 20
-    },
     {
       "date": "2026-12-13",
       "hi": 70,
@@ -34,11 +28,11 @@
     }
   ],
   "picks": [
-    "xmasparade",
-    "gingerbread",
+    "winterfest",
     "boardwalk",
     "xmasmarket",
     "nutcracker",
+    "gallerynight",
     "pccLights"
   ],
   "weekly": [
@@ -118,7 +112,6 @@
     {
       "id": "christmascoast",
       "dates": [
-        "2026-12-12",
         "2026-12-13"
       ],
       "title": "Pensacola Children's Chorus: Christmas on the Coast",
@@ -131,57 +124,8 @@
       "src": "https://www.pensacolasaenger.com/events/"
     },
     {
-      "id": "gingerbread",
-      "date": "2026-12-12",
-      "title": "Gingerbread House Competition",
-      "time": "See event page",
-      "t": "12:00",
-      "place": "220 W Garden St",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Listed on the Downtown Pensacola calendar.",
-      "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "xmasparade",
-      "date": "2026-12-12",
-      "title": "Pensacola Christmas Parade",
-      "time": "5:30 PM",
-      "t": "17:30",
-      "place": "Downtown Pensacola",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Annual downtown holiday parade, Sat Dec 12 at 5:30 PM per PensacolaBeach.com.",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/"
-    },
-    {
-      "id": "molinoparade",
-      "date": "2026-12-12",
-      "title": "Molino Christmas Parade",
-      "time": "Line-up 10 AM, parade about 11 AM; family fun day 12 to 2 PM (separate listing)",
-      "t": "11:00",
-      "place": "Starts at 4325 Crabtree Church Rd, Molino; family day at Don Sutton Ballpark",
-      "area": "elsewhere",
-      "section": "seasonal",
-      "note": "Community parade with floats, then family activities. Two listings give slightly different details; see event page.",
-      "src": "https://allevents.in/molino/molino-christmas-parade/200031053536532"
-    },
-    {
-      "id": "thunderstruck",
-      "date": "2026-12-12",
-      "title": "Thunderstruck: AC/DC tribute",
-      "time": "8 PM",
-      "t": "20:00",
-      "place": "Vinyl Music Hall, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Tribute band show, per a third-party concert guide.",
-      "src": "https://pensacolaflconcerts.com/december/"
-    },
-    {
       "id": "boardwalk",
       "dates": [
-        "2026-12-12",
         "2026-12-13",
         "2026-12-19",
         "2026-12-20"
@@ -434,18 +378,6 @@
       "free": true,
       "note": "Headline lists Dec 18 and 19 and calls it free; hours not confirmed.",
       "src": "https://www.mustdopensacola.com/news/pensacola-christian-college-christmas-lights-drive-thru-2026"
-    },
-    {
-      "id": "camellia",
-      "date": "2026-12-12",
-      "title": "88th Annual Camellia Flower Show and Plant Sales",
-      "time": "See event page",
-      "t": "09:00",
-      "place": "Uptown Pensacola",
-      "area": "elsewhere",
-      "section": "seasonal",
-      "note": "Listed on Visit Pensacola for Dec 12; time and venue details not shown in the listing.",
-      "src": "https://www.visitpensacola.com/events/88th-annual-camellia-flower-show-plant-sales/"
     },
     {
       "id": "breakfastsanta",
@@ -804,5 +736,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Refresh Sat Dec 12: news (WEAR, NorthEscambia.com home page), Visit Pensacola, Must Do Pensacola and the NWS forecast were read after allowing those hosts. PNJ is blocked by the site itself. Visit Pensacola only showed Dec 12 and 13 (first 24 of about 1,000 listings), so events after Dec 14 carry over from earlier nights. NorthEscambia's events page is stale (2018 content) and no Gonzalez, Molino, Beulah or Cantonment events were found. No restaurant openings or closings were found, so restaurants are unchanged. Forecast covers Dec 12 to 16; rain 10 on Dec 15-16 is an estimate where NWS gave no percentage."
+  "coverage_note": "Partial refresh Sun Dec 13: this run's page reads of Visit Pensacola, PensacolaBeach.com, Must Do Pensacola, Local Pulse, WEAR, NorthEscambia.com and the NWS forecast were all blocked by permission errors, so only past events were removed. Weather covers only the days carried over from Dec 7 and may be out of date. News, restaurants and event details are unchanged from the Dec 12 refresh, and no new Gonzalez or north Escambia events were found. The generated time was left alone on purpose so the stale-data warning shows."
 }
