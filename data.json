@@ -1,13 +1,7 @@
 {
   "generated": "2026-12-07T21:23:50-06:00",
-  "weekend_note": "Forecast could not be refreshed overnight. The last NWS read showed Sun Dec 13 as wet, so lean on indoor picks: the Nutcracker at the Saenger (Dec 18 to 20) and Gallery Night (Dec 18). Winterfest, the Christmas Market and the boardwalk Santa photos are outdoors, so check the weather first.",
+  "weekend_note": "Forecast for Dec 18 to 20 was not available in this refresh. This week starts breezy and cooler, with a NWS read from Dec 11 showing sunny, dry days Tuesday through Thursday. For the weekend, the Nutcracker at the Saenger (Dec 18 to 20), Gallery Night (Dec 18) and the Candlelight concerts are indoor options; Winterfest, the Christmas Market and the boardwalk Santa photos are outdoors, so check the forecast first.",
   "weather": [
-    {
-      "date": "2026-12-13",
-      "hi": 70,
-      "lo": 61,
-      "rain": 100
-    },
     {
       "date": "2026-12-14",
       "hi": 68,
@@ -91,15 +85,14 @@
     {
       "id": "winterfest",
       "title": "Winterfest",
-      "time": "5 to 8 PM (Dec 13 listing); see event page for other nights",
+      "time": "Evenings, about 5 to 8 PM; see event page for each night",
       "t": "17:00",
       "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
       "area": "downtown",
       "section": "seasonal",
-      "note": "Runs Dec 11, 13 and 18 to 24. Visit Pensacola says the stage show is free; Santa and Grinch photos need a reservation. No ticket prices listed.",
+      "note": "Runs Dec 18 to 24 (Dec 13 night is over). Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. Times for individual nights not stated, so see the event page.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-13",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
@@ -110,23 +103,8 @@
       ]
     },
     {
-      "id": "christmascoast",
-      "dates": [
-        "2026-12-13"
-      ],
-      "title": "Pensacola Children's Chorus: Christmas on the Coast",
-      "time": "Sat and Sun 2:30 PM",
-      "t": "19:30",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Fri 7:30 PM, Sat and Sun 2:30 PM, confirmed on the Saenger page. Ticket prices not shown there.",
-      "src": "https://www.pensacolasaenger.com/events/"
-    },
-    {
       "id": "boardwalk",
       "dates": [
-        "2026-12-13",
         "2026-12-19",
         "2026-12-20"
       ],
@@ -139,19 +117,6 @@
       "free": true,
       "note": "Free Santa photos on the boardwalk, per PensacolaBeach.com.",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/"
-    },
-    {
-      "id": "luminary",
-      "date": "2026-12-13",
-      "title": "North Hill Luminary Night",
-      "time": "5 to 7 PM",
-      "t": "17:00",
-      "place": "Alabama Square, North Hill",
-      "area": "downtown",
-      "section": "free",
-      "free": true,
-      "note": "Per a local holiday guide, no RSVP needed.",
-      "src": "https://www.bestrealtorsinpensacola.com/blog/2026/11/17/christmas-in-pensacola-2026-events-bars-brunches"
     },
     {
       "id": "xmasmarket",
@@ -378,18 +343,6 @@
       "free": true,
       "note": "Headline lists Dec 18 and 19 and calls it free; hours not confirmed.",
       "src": "https://www.mustdopensacola.com/news/pensacola-christian-college-christmas-lights-drive-thru-2026"
-    },
-    {
-      "id": "breakfastsanta",
-      "date": "2026-12-13",
-      "title": "Breakfast with Santa at Garden and Grain",
-      "time": "See event page",
-      "t": "09:00",
-      "place": "Downtown Pensacola",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Listed on Visit Pensacola for Dec 13; time and price not shown.",
-      "src": "https://www.visitpensacola.com/events/garden-grain-hosts-breakfast-with-santa/"
     }
   ],
   "restaurants": [
@@ -736,5 +689,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Partial refresh Sun Dec 13: this run's page reads of Visit Pensacola, PensacolaBeach.com, Must Do Pensacola, Local Pulse, WEAR, NorthEscambia.com and the NWS forecast were all blocked by permission errors, so only past events were removed. Weather covers only the days carried over from Dec 7 and may be out of date. News, restaurants and event details are unchanged from the Dec 12 refresh, and no new Gonzalez or north Escambia events were found. The generated time was left alone on purpose so the stale-data warning shows."
+  "coverage_note": "Partial refresh Mon Dec 14: page reads of Visit Pensacola's events list, Must Do Pensacola, WEAR and NorthEscambia.com were blocked by permission errors, so no new events, restaurant updates, news or Gonzalez/north county items were added. Only events that ended before today were removed. Weather days Dec 14 to 16 come from an NWS page copy dated Dec 11 and may be out of date; rain chances for Dec 15 and 16 were not stated there and carry over from the earlier run. Winterfest dates were confirmed on Visit Pensacola. The generated time was left alone on purpose so the stale-data warning shows."
 }
