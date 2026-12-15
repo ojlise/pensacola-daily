@@ -1,40 +1,70 @@
 {
-  "generated": "2026-12-07T21:23:50-06:00",
-  "weekend_note": "Forecast for Dec 18 to 20 was not available in this refresh. This week starts breezy and cooler, with a NWS read from Dec 11 showing sunny, dry days Tuesday through Thursday. For the weekend, the Nutcracker at the Saenger (Dec 18 to 20), Gallery Night (Dec 18) and the Candlelight concerts are indoor options; Winterfest, the Christmas Market and the boardwalk Santa photos are outdoors, so check the forecast first.",
+  "generated": "2026-12-15T10:48:15-06:00",
+  "weekend_note": "Fri Dec 18 and Sun Dec 20 look dry and cool (highs near 60), but Sat Dec 19 has about a 65% rain chance, and Thu Dec 17 about 55%, per AccuWeather. Indoor picks: The Nutcracker at the Saenger, White Tie Christmas at the Bay Center and Candlelight at First United Methodist. Winterfest, the Christmas Market and the boardwalk Santa photos are outdoors, so Friday or Sunday is the safer bet.",
   "weather": [
     {
-      "date": "2026-12-14",
-      "hi": 68,
-      "lo": 40,
-      "rain": 40
-    },
-    {
       "date": "2026-12-15",
-      "hi": 54,
-      "lo": 40,
-      "rain": 10
+      "hi": 53,
+      "lo": 35,
+      "rain": 2
     },
     {
       "date": "2026-12-16",
       "hi": 57,
-      "lo": 45,
-      "rain": 10
+      "lo": 42,
+      "rain": 1
+    },
+    {
+      "date": "2026-12-17",
+      "hi": 67,
+      "lo": 41,
+      "rain": 55
+    },
+    {
+      "date": "2026-12-18",
+      "hi": 61,
+      "lo": 40,
+      "rain": 4
+    },
+    {
+      "date": "2026-12-19",
+      "hi": 57,
+      "lo": 37,
+      "rain": 65
+    },
+    {
+      "date": "2026-12-20",
+      "hi": 58,
+      "lo": 41,
+      "rain": 4
+    },
+    {
+      "date": "2026-12-21",
+      "hi": 64,
+      "lo": 53,
+      "rain": 2
+    },
+    {
+      "date": "2026-12-22",
+      "hi": 70,
+      "lo": 61,
+      "rain": 67
     }
   ],
   "picks": [
     "winterfest",
-    "boardwalk",
-    "xmasmarket",
-    "nutcracker",
     "gallerynight",
-    "pccLights"
+    "nutcracker",
+    "whitetie",
+    "xmasmarket",
+    "boardwalk"
   ],
   "weekly": [
     {
       "day": "Saturday",
       "title": "Palafox Market",
       "place": "50 N Palafox St, downtown",
-      "note": "Weekly Saturday market; the downtown calendar lists Dec 12, 19 and 26. Hours not shown. Free to browse.",
+      "note": "Saturday market at 50 N Palafox; the downtown calendar lists Dec 19 and 26 and no January Saturdays. Hours not shown. Free to browse.",
       "src": "https://downtownpensacola.com/events"
     },
     {
@@ -48,7 +78,7 @@
       "day": "Wednesday",
       "title": "Palafox Market Holiday Edition",
       "place": "MLK Jr. Plaza, Palafox St, 4 to 8 PM",
-      "note": "Wednesdays 4 to 8 PM; PensacolaBeach.com lists Dec 9 and 16 in the remaining window. Price not shown.",
+      "note": "PensacolaBeach.com lists the holiday edition Wednesdays 4 to 8 PM; only Dec 16 remains. Price not shown.",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/"
     }
   ],
@@ -71,7 +101,11 @@
       "dates": [
         "2026-12-17",
         "2026-12-24",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-07",
+        "2027-01-14",
+        "2027-01-21",
+        "2027-01-28"
       ],
       "title": "Live Music at The Rooftop",
       "time": "See event page",
@@ -79,7 +113,7 @@
       "place": "400 S Jefferson St, 4th floor",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Weekly Thursday live music listed from Nov 19 through Dec 31.",
+      "note": "Weekly Thursday live music through Jan 28 per the downtown calendar; times not shown.",
       "src": "https://downtownpensacola.com/events"
     },
     {
@@ -90,7 +124,7 @@
       "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
       "area": "downtown",
       "section": "seasonal",
-      "note": "Runs Dec 18 to 24 (Dec 13 night is over). Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. Times for individual nights not stated, so see the event page.",
+      "note": "Runs Dec 18 to 24. Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. The downtown calendar also lists the Polar Express Tour, Grinch photos and Santa photos, plus A Christmas Carol Dec 20 to 24. Nightly times not stated.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
         "2026-12-18",
@@ -129,7 +163,7 @@
       "area": "downtown",
       "section": "free",
       "free": true,
-      "note": "Dec 13 to 23 at Museum Plaza. PensacolaBeach.com says admission is free; hours not listed.",
+      "note": "Dec 13 to 23, admission free per PensacolaBeach.com. The downtown calendar lists it at 300 S Tarragona St for Dec 16 to 23, so check the event page for hours and exact spot.",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/"
     },
     {
@@ -154,8 +188,8 @@
       "place": "Pensacola Bay Center",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Holiday rock show, per a third-party concert calendar.",
-      "src": "https://pensacolaflconcerts.com/december/"
+      "note": "Holiday rock show; tickets required, per Must Do Pensacola.",
+      "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-december-2026"
     },
     {
       "id": "gallerynight",
@@ -166,8 +200,9 @@
       "place": "Downtown Pensacola",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Downtown art night; price not listed.",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/"
+      "note": "Downtown art night; Must Do Pensacola lists it as free.",
+      "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-december-2026",
+      "free": true
     },
     {
       "id": "candlelight",
@@ -215,7 +250,7 @@
       "area": "downtown",
       "section": "entertainment",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/",
-      "note": "Dec 19 vs Macon Mayhem; Dec 23, 26 and 27 vs Athens Rock Lobsters, per the downtown calendar. Dec 19 is Holiday Movie Night."
+      "note": "Dec 19 Holiday Movie Night vs Macon Mayhem; Dec 23 Home for the Holidays, Dec 26 Military Appreciation Night and Dec 27 Moana Night, all vs Athens Rock Lobsters. Prices not shown."
     },
     {
       "id": "brickman",
@@ -233,13 +268,13 @@
       "id": "gaffigan",
       "date": "2026-12-28",
       "title": "Jim Gaffigan: Everything is Wonderful!",
-      "time": "7 PM",
+      "time": "See event page",
       "t": "19:00",
       "place": "Pensacola Bay Center, 201 E Gregory St",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Listed Dec 28 on both the downtown calendar and a third-party concert guide; that guide's ticket link slug carries a different date, so confirm before buying.",
-      "src": "https://pensacolaflconcerts.com/december/"
+      "note": "Listed Dec 28 on the downtown calendar; confirm time and tickets on the event page.",
+      "src": "https://downtownpensacola.com/events"
     },
     {
       "id": "pso-nye",
@@ -294,13 +329,13 @@
       "id": "pso-jan",
       "date": "2027-01-09",
       "title": "Pensacola Symphony Orchestra: Beethoven & Blue Jeans",
-      "time": "See event page",
-      "t": "19:00",
-      "place": "Saenger Theatre area, 118 S Palafox Pl",
+      "time": "7:30 PM",
+      "t": "19:30",
+      "place": "Saenger Theatre, 118 S Palafox Pl",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Listed on the downtown calendar; time not shown.",
-      "src": "https://downtownpensacola.com/events"
+      "note": "Listed on the Saenger page; price not shown.",
+      "src": "https://www.pensacolasaenger.com/events/"
     },
     {
       "id": "flyers-jan",
@@ -315,7 +350,7 @@
       "place": "Pensacola Bay Center, 201 E Gregory St",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Country Night Jan 15, Wiener Dog Race Night Jan 16, Youth Jersey Giveaway Night Jan 17, per the downtown calendar. Start times not listed there.",
+      "note": "Country Night Jan 15, Wiener Dog Race Night Jan 16, Youth Jersey Giveaway Night Jan 17, per the downtown calendar. Start times not listed.",
       "src": "https://downtownpensacola.com/events"
     },
     {
@@ -324,11 +359,11 @@
       "title": "Heather McMahan",
       "time": "See event page",
       "t": "19:00",
-      "place": "118 S Palafox Pl, downtown",
+      "place": "Saenger Theatre, 118 S Palafox Pl",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Comedy show listed on the downtown calendar; time not shown.",
-      "src": "https://downtownpensacola.com/events"
+      "note": "Comedy show on the Saenger listing; time and price not shown.",
+      "src": "https://www.pensacolasaenger.com/events/"
     },
     {
       "id": "pccLights",
@@ -343,6 +378,139 @@
       "free": true,
       "note": "Headline lists Dec 18 and 19 and calls it free; hours not confirmed.",
       "src": "https://www.mustdopensacola.com/news/pensacola-christian-college-christmas-lights-drive-thru-2026"
+    },
+    {
+      "id": "flyers-jan2",
+      "dates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "title": "Pensacola Ice Flyers vs Knoxville Ice Bears",
+      "time": "See event page",
+      "t": "19:05",
+      "place": "Pensacola Bay Center, 201 E Gregory St",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Retro Video Game Night Jan 29, Mardi Gras Night Jan 30, Friends and Family Jan 31, per the downtown calendar. Start times not listed.",
+      "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "zoobilee",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "title": "Christmas Zoobilee at Gulf Breeze Zoo",
+      "time": "10 AM to 4 PM",
+      "t": "10:00",
+      "place": "Gulf Breeze Zoo, Gulf Breeze",
+      "area": "elsewhere",
+      "section": "seasonal",
+      "note": "Holiday day at the zoo; regular zoo admission required, per Must Do Pensacola.",
+      "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-december-2026"
+    },
+    {
+      "id": "rooftop-movie",
+      "dates": [
+        "2026-12-16",
+        "2026-12-23"
+      ],
+      "title": "Holiday Movie Night at The Rooftop",
+      "time": "See event page",
+      "t": "19:00",
+      "place": "400 S Jefferson St, 4th floor",
+      "area": "downtown",
+      "section": "seasonal",
+      "note": "Dec 16 shows The Holiday and National Lampoon's Christmas Vacation; Dec 23 shows Home Alone, per the downtown calendar.",
+      "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "cabaret",
+      "date": "2026-12-17",
+      "title": "Opera After Dark: Christmas Cabaret",
+      "time": "See event page",
+      "t": "19:00",
+      "place": "201 E Zaragoza St, downtown",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Holiday cabaret night; time and price not shown.",
+      "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "elvis",
+      "date": "2027-01-10",
+      "title": "Elvis in Person: Matt Stone & the TEC Band",
+      "time": "7 PM",
+      "t": "19:00",
+      "place": "Saenger Theatre, 118 S Palafox Pl",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Tribute concert; price not shown.",
+      "src": "https://www.pensacolasaenger.com/events/"
+    },
+    {
+      "id": "wiz",
+      "date": "2027-01-12",
+      "title": "The Wiz (touring)",
+      "time": "7:30 PM",
+      "t": "19:30",
+      "place": "Saenger Theatre, 118 S Palafox Pl",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Touring musical; price not shown.",
+      "src": "https://www.pensacolasaenger.com/events/"
+    },
+    {
+      "id": "mardigras-kick",
+      "date": "2027-01-02",
+      "title": "Pensacola Mardi Gras Kick-Off Celebration",
+      "time": "See event page",
+      "t": "12:00",
+      "place": "Downtown Pensacola",
+      "area": "downtown",
+      "section": "seasonal",
+      "note": "Season kickoff on the downtown calendar; venue, time and price not shown.",
+      "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "tosca",
+      "dates": [
+        "2027-01-22",
+        "2027-01-24"
+      ],
+      "title": "Pensacola Opera: Puccini's Tosca",
+      "time": "See event page",
+      "t": "19:00",
+      "place": "118 S Palafox St, downtown",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Listed Jan 22 and 24 on the downtown calendar; times not shown.",
+      "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "pawdigras",
+      "date": "2027-01-24",
+      "title": "6th Annual Pensacola Paw-di Gras",
+      "time": "See event page",
+      "t": "13:00",
+      "place": "50 E Garden St, downtown",
+      "area": "downtown",
+      "section": "seasonal",
+      "note": "Pet Mardi Gras event; time and price not shown.",
+      "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "mozart",
+      "date": "2027-01-30",
+      "title": "Pensacola Symphony Orchestra: Mozart Madness",
+      "time": "See event page",
+      "t": "19:00",
+      "place": "500 N Palafox St",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Listed on the downtown calendar; time not shown.",
+      "src": "https://downtownpensacola.com/events"
     }
   ],
   "restaurants": [
@@ -538,61 +706,61 @@
     {
       "name": "Foxtail Coffee Co. (Gulf Breeze)",
       "status": "soon",
-      "when": "New location announced Dec 3; opening date not read",
-      "place": "Gulf Breeze",
+      "when": "Planning stage; development plans reportedly filed Oct 29, no opening date announced",
+      "place": "Gulf Breeze Parkway near Saroco Rd (Midway)",
       "kind": "Coffee shop",
-      "note": "Headline only; article not opened, so address and date are unconfirmed.",
+      "note": "Must Do Pensacola says the company is pursuing a site between Gulf Breeze and Navarre; final layout unconfirmed.",
       "src": "https://www.mustdopensacola.com/news/foxtail-coffee-gulf-breeze"
     }
   ],
   "news": [
     {
-      "title": "Arrest report details texts before Pensacola mother and son were shot",
+      "title": "Cold blast brings freeze threat to the Gulf Coast",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/arrest-report-texts-sparked-argument-before-pensacola-mother-and-son-were-shot-dead",
-      "summary": "Arrest records describe a text exchange that came before the fatal shooting of a Pensacola mother and her son."
+      "url": "https://weartv.com/news/local/cold-bast-brings-freeze-threat-to-the-gulf-coast",
+      "summary": "WEAR reports a cold snap and a freeze threat for the Gulf Coast. Only the headline was available."
     },
     {
-      "title": "Pensacola man charged in killing of woman and 10-year-old makes first court appearance",
+      "title": "Deputies arrest woman over damaged Century park Christmas display",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/pensacola-man-charged-for-murder-of-woman-10-year-old-makes-first-video-court-appearance",
-      "summary": "The man charged in the double killing appeared by video for his first court hearing."
+      "url": "https://weartv.com/news/local/deputies-arrest-45-year-old-woman-for-damaged-century-park-christmas-display",
+      "summary": "Escambia authorities say a 45-year-old woman damaged holiday decorations at Century's town park, over $1,000 in damage, and was jailed."
     },
     {
-      "title": "Ace Hardware donates 150 Christmas trees to Studer Children's Hospital",
+      "title": "Sheriff: Vinson case may be resolved by Christmas",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/ace-hardware-donates-150-christmas-trees-to-brighten-rooms-at-studer-childrens-hospital",
-      "summary": "The trees will decorate patient rooms at the Pensacola children's hospital."
+      "url": "https://weartv.com/news/local/sheriff-vinson-case-may-be-resolved-by-christmas-as-evidence-goes-to-state-authorities",
+      "summary": "The Santa Rosa sheriff expects the Carey Vinson camping-death case could wrap up soon as evidence goes to state authorities; no arrests so far."
     },
     {
-      "title": "FPL team meets goal of 503 bike donations in Pensacola",
+      "title": "Report: cleaner took $129K in jewelry from Cantonment homeowner",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/fpl-team-meets-goal-with-503-bike-donations-complete-with-helmets-in-pensacola",
-      "summary": "An FPL team reached its goal of donating 503 bicycles, each with a helmet."
+      "url": "https://weartv.com/news/local/report-cleaning-lady-stole-129k-worth-of-jewelry-from-92-year-old-cantonment-homeowner",
+      "summary": "A report alleges a house cleaner took about $129,000 in jewelry from an elderly Cantonment homeowner."
     },
     {
-      "title": "Milton High teacher named Santa Rosa Teacher of the Year",
+      "title": "Santa Rosa commissioners weigh donating Fisher Hamilton site for Hwy 90 widening",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/milton-high-teacher-dr-roxanna-ford-named-santa-rosa-teacher-of-the-year",
-      "summary": "Dr. Roxanna Ford of Milton High School received the county's top teaching honor."
+      "url": "https://weartv.com/news/local/santa-rosa-commissioners-weigh-donating-fisher-hamilton-site-for-hwy-90-widening",
+      "summary": "County commissioners are considering giving up the Fisher Hamilton site for the Highway 90 widening. Headline only."
     },
     {
-      "title": "Three arrested in November Milton-area shooting; one still wanted",
-      "source": "WEAR",
-      "url": "https://weartv.com/news/local/three-arrested-in-november-2025-milton-area-shooting-one-still-wanted-on-several-charges",
-      "summary": "Three men have been arrested over a November shooting near Milton, and a fourth is still being sought."
+      "title": "City estimates February 2027 for Sanders Beach Park completion",
+      "source": "City of Pensacola",
+      "url": "https://www.cityofpensacola.com/m/newsflash/Home/Detail/5320",
+      "summary": "Boardwalk and seawall repairs from storm damage were added to the park renovation, now expected to finish in February 2027."
     },
     {
-      "title": "Escambia County approves $8 million to resurface 47 roads",
-      "source": "NorthEscambia.com",
-      "url": "https://www.northescambia.com/",
-      "summary": "The county commission approved about $8 million for resurfacing work on 47 roads. Listed on the NorthEscambia.com home page; article page not opened."
+      "title": "Hurricane Isaias recovery: park status",
+      "source": "City of Pensacola",
+      "url": "https://www.cityofpensacola.com/m/newsflash/Home/Detail/5281",
+      "summary": "As of Dec 9 all city parks have reopened except Bay Bluffs Park; the Gull Point Resource Center and East Pensacola Heights Clubhouse remain closed."
     },
     {
-      "title": "UWF and Escambia Westgate School start applied behavior analysis internships",
-      "source": "NorthEscambia.com",
-      "url": "https://www.northescambia.com/",
-      "summary": "The University of West Florida and Escambia Westgate School are partnering on hands-on internships. Listed on the NorthEscambia.com home page; article page not opened."
+      "title": "Brownsville disaster resource center to close Dec 18",
+      "source": "City of Pensacola",
+      "url": "https://www.cityofpensacola.com/m/newsflash/Home/Detail/5295",
+      "summary": "The Brownsville Community Center disaster resource center is open daily 9 AM to 7 PM and closes permanently Friday, Dec 18."
     }
   ],
   "sources": [
@@ -689,5 +857,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "Partial refresh Mon Dec 14: page reads of Visit Pensacola's events list, Must Do Pensacola, WEAR and NorthEscambia.com were blocked by permission errors, so no new events, restaurant updates, news or Gonzalez/north county items were added. Only events that ended before today were removed. Weather days Dec 14 to 16 come from an NWS page copy dated Dec 11 and may be out of date; rain chances for Dec 15 and 16 were not stated there and carry over from the earlier run. Winterfest dates were confirmed on Visit Pensacola. The generated time was left alone on purpose so the stale-data warning shows."
+  "coverage_note": "Refreshed Tue Dec 15. Events come from Downtown Pensacola, PensacolaBeach.com, the Saenger page (page 1 only), Visit Pensacola (partial pages) and Must Do Pensacola's December roundup; times and prices are mostly not listed, so many say See event page. Weather is AccuWeather's Dec 15 to 22 forecast; the NWS copy was from Dec 11 and disagreed on Dec 17, and AccuWeather had no timestamp. NorthEscambia.com loaded only an old cached copy with no current events or links, so Gonzalez, Molino, Beulah and Cantonment coverage is thin and news there came from WEAR. Restaurant statuses are unchanged except Foxtail Coffee; no new reporting was found for Fifth Course, Dill Dinkers, Emerald Fortress, Jones' Shakes or ALDI Gulf Breeze."
 }
