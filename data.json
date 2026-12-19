@@ -1,19 +1,7 @@
 {
   "generated": "2026-12-15T10:48:15-06:00",
-  "weekend_note": "Fri Dec 18 and Sun Dec 20 look dry and cool (highs near 60), but Sat Dec 19 has about a 65% rain chance, and Thu Dec 17 about 55%, per AccuWeather. Indoor picks: The Nutcracker at the Saenger, White Tie Christmas at the Bay Center and Candlelight at First United Methodist. Winterfest, the Christmas Market and the boardwalk Santa photos are outdoors, so Friday or Sunday is the safer bet.",
+  "weekend_note": "Forecast not refreshed this run, so check the weather before heading out. Dec 19 to 20 picks: Ballet Pensacola's Nutcracker at the Saenger and the Ice Flyers game at the Bay Center are indoors; Winterfest, the Christmas Market, Santa photos on the Pensacola Beach boardwalk and Christmas Zoobilee in Gulf Breeze are outdoors.",
   "weather": [
-    {
-      "date": "2026-12-17",
-      "hi": 67,
-      "lo": 41,
-      "rain": 55
-    },
-    {
-      "date": "2026-12-18",
-      "hi": 61,
-      "lo": 40,
-      "rain": 4
-    },
     {
       "date": "2026-12-19",
       "hi": 57,
@@ -41,11 +29,11 @@
   ],
   "picks": [
     "winterfest",
-    "gallerynight",
     "nutcracker",
-    "whitetie",
+    "boardwalk",
     "xmasmarket",
-    "boardwalk"
+    "zoobilee",
+    "flyers"
   ],
   "weekly": [
     {
@@ -80,7 +68,6 @@
     {
       "id": "rooftop",
       "dates": [
-        "2026-12-17",
         "2026-12-24",
         "2026-12-31",
         "2027-01-07",
@@ -108,7 +95,6 @@
       "note": "Runs Dec 18 to 24. Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. The downtown calendar also lists the Polar Express Tour, Grinch photos and Santa photos, plus A Christmas Carol Dec 20 to 24. Nightly times not stated.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -161,34 +147,8 @@
       "src": "https://www.pensacolasaenger.com/events/"
     },
     {
-      "id": "whitetie",
-      "date": "2026-12-18",
-      "title": "White Tie Rock Ensemble: A White Tie Christmas",
-      "time": "7:30 PM",
-      "t": "19:30",
-      "place": "Pensacola Bay Center",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Holiday rock show; tickets required, per Must Do Pensacola.",
-      "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-december-2026"
-    },
-    {
-      "id": "gallerynight",
-      "date": "2026-12-18",
-      "title": "Gallery Night: Home for the Holidays",
-      "time": "5 to 9 PM",
-      "t": "17:00",
-      "place": "Downtown Pensacola",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Downtown art night; Must Do Pensacola lists it as free.",
-      "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-december-2026",
-      "free": true
-    },
-    {
       "id": "candlelight",
       "dates": [
-        "2026-12-18",
         "2026-12-19"
       ],
       "title": "Candlelight concerts at First United Methodist Church",
@@ -203,7 +163,6 @@
     {
       "id": "ebenezer",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20"
       ],
@@ -403,18 +362,6 @@
       "area": "downtown",
       "section": "seasonal",
       "note": "Dec 23 shows Home Alone, per the downtown calendar; time not shown.",
-      "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "cabaret",
-      "date": "2026-12-17",
-      "title": "Opera After Dark: Christmas Cabaret",
-      "time": "See event page",
-      "t": "19:00",
-      "place": "201 E Zaragoza St, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Holiday cabaret night; time and price not shown.",
       "src": "https://downtownpensacola.com/events"
     },
     {
@@ -735,12 +682,6 @@
       "source": "City of Pensacola",
       "url": "https://www.cityofpensacola.com/m/newsflash/Home/Detail/5281",
       "summary": "As of Dec 9 all city parks have reopened except Bay Bluffs Park; the Gull Point Resource Center and East Pensacola Heights Clubhouse remain closed."
-    },
-    {
-      "title": "Brownsville disaster resource center to close Dec 18",
-      "source": "City of Pensacola",
-      "url": "https://www.cityofpensacola.com/m/newsflash/Home/Detail/5295",
-      "summary": "The Brownsville Community Center disaster resource center is open daily 9 AM to 7 PM and closes permanently Friday, Dec 18."
     }
   ],
   "sources": [
@@ -837,5 +778,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "PARTIAL refresh Thu Dec 17: live research failed this run (fetch permission to the event, news and weather sites went unanswered, and only a stale Dec 11 NWS copy loaded), so nothing new was added. Only items that have already passed were removed (Dec 15 and 16 weather, the Dec 16 Rooftop movie night, the final Holiday Wednesday market). Event details, the Dec 15 weather forecast, weekend note, restaurant statuses and news are carried over from Dec 15 and may be out of date; generated was left unchanged so the stale-data warning shows. NorthEscambia.com coverage for Gonzalez, Molino, Beulah and Cantonment remains thin."
+  "coverage_note": "PARTIAL refresh Sat Dec 19: live research largely failed (fetch permission was refused for the event, news, restaurant and NorthEscambia.com sites; only a stale AccuWeather copy from Dec 16 and an undated NorthEscambia page from last December loaded). Only items that have already passed were removed (Dec 17 and 18 weather, past event dates, the Dec 18 Brownsville closure news item) and picks were reset to upcoming events. Event details, weather numbers, restaurant statuses and news are otherwise carried over from Dec 15 and may be out of date. Generated was left unchanged so the stale-data warning shows. Gonzalez, Molino, Beulah and Cantonment coverage remains thin."
 }
