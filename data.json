@@ -1,13 +1,7 @@
 {
   "generated": "2026-12-15T10:48:15-06:00",
-  "weekend_note": "Forecast not refreshed this run, so check the weather before heading out. Dec 19 to 20 picks: Ballet Pensacola's Nutcracker at the Saenger and the Ice Flyers game at the Bay Center are indoors; Winterfest, the Christmas Market, Santa photos on the Pensacola Beach boardwalk and Christmas Zoobilee in Gulf Breeze are outdoors.",
+  "weekend_note": "Forecast and event details were not refreshed this run, so check the weather and event pages before heading out. Today's picks: Ballet Pensacola's Nutcracker matinee at the Saenger is indoors; Winterfest, the Christmas Market, Santa photos on the Pensacola Beach boardwalk and Christmas Zoobilee in Gulf Breeze are outdoors.",
   "weather": [
-    {
-      "date": "2026-12-19",
-      "hi": 57,
-      "lo": 37,
-      "rain": 65
-    },
     {
       "date": "2026-12-20",
       "hi": 58,
@@ -95,7 +89,6 @@
       "note": "Runs Dec 18 to 24. Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. The downtown calendar also lists the Polar Express Tour, Grinch photos and Santa photos, plus A Christmas Carol Dec 20 to 24. Nightly times not stated.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
@@ -106,7 +99,6 @@
     {
       "id": "boardwalk",
       "dates": [
-        "2026-12-19",
         "2026-12-20"
       ],
       "title": "Christmas on the Boardwalk: Photos with Santa",
@@ -147,23 +139,8 @@
       "src": "https://www.pensacolasaenger.com/events/"
     },
     {
-      "id": "candlelight",
-      "dates": [
-        "2026-12-19"
-      ],
-      "title": "Candlelight concerts at First United Methodist Church",
-      "time": "Dec 18: 6 PM Lord of the Rings, 8:30 PM Coldplay and Imagine Dragons; Dec 19: 8:30 PM Christmas Classics",
-      "t": "18:00",
-      "place": "First United Methodist Church, Pensacola",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Candlelit string-style tribute concerts; prices not shown.",
-      "src": "https://pensacolaflconcerts.com/december/"
-    },
-    {
       "id": "ebenezer",
       "dates": [
-        "2026-12-19",
         "2026-12-20"
       ],
       "title": "Ebenezer's Trailer Park Christmas Speck-Tac-Yule-R!",
@@ -178,7 +155,6 @@
     {
       "id": "flyers",
       "dates": [
-        "2026-12-19",
         "2026-12-23",
         "2026-12-26",
         "2026-12-27"
@@ -306,20 +282,6 @@
       "src": "https://www.pensacolasaenger.com/events/"
     },
     {
-      "id": "pccLights",
-      "date": "2026-12-18",
-      "end": "2026-12-19",
-      "title": "Free Christmas Lights Drive-Thru at Pensacola Christian College",
-      "time": "See event page",
-      "t": "18:00",
-      "place": "Pensacola Christian College",
-      "area": "elsewhere",
-      "section": "free",
-      "free": true,
-      "note": "Headline lists Dec 18 and 19 and calls it free; hours not confirmed.",
-      "src": "https://www.mustdopensacola.com/news/pensacola-christian-college-christmas-lights-drive-thru-2026"
-    },
-    {
       "id": "flyers-jan2",
       "dates": [
         "2027-01-29",
@@ -338,7 +300,6 @@
     {
       "id": "zoobilee",
       "dates": [
-        "2026-12-19",
         "2026-12-20"
       ],
       "title": "Christmas Zoobilee at Gulf Breeze Zoo",
@@ -778,5 +739,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "PARTIAL refresh Sat Dec 19: live research largely failed (fetch permission was refused for the event, news, restaurant and NorthEscambia.com sites; only a stale AccuWeather copy from Dec 16 and an undated NorthEscambia page from last December loaded). Only items that have already passed were removed (Dec 17 and 18 weather, past event dates, the Dec 18 Brownsville closure news item) and picks were reset to upcoming events. Event details, weather numbers, restaurant statuses and news are otherwise carried over from Dec 15 and may be out of date. Generated was left unchanged so the stale-data warning shows. Gonzalez, Molino, Beulah and Cantonment coverage remains thin."
+  "coverage_note": "This run could not read any source pages (fetches were refused), so only past-dated items were removed. Events, restaurants, news and weather were not refreshed and may be out of date."
 }
