@@ -1,13 +1,7 @@
 {
   "generated": "2026-12-15T10:48:15-06:00",
-  "weekend_note": "Forecast and event details were not refreshed this run, so check the weather and event pages before heading out. Today's picks: Ballet Pensacola's Nutcracker matinee at the Saenger is indoors; Winterfest, the Christmas Market, Santa photos on the Pensacola Beach boardwalk and Christmas Zoobilee in Gulf Breeze are outdoors.",
+  "weekend_note": "Details were not refreshed this run, so check the weather and event pages before heading out. Picks for the next few days: Winterfest and the Christmas Market downtown are outdoors (the older forecast showed rain Dec 22, so confirm); Jim Brickman at the Saenger on Dec 23 and Ice Flyers hockey at the Bay Center are indoors.",
   "weather": [
-    {
-      "date": "2026-12-20",
-      "hi": 58,
-      "lo": 41,
-      "rain": 4
-    },
     {
       "date": "2026-12-21",
       "hi": 64,
@@ -23,11 +17,11 @@
   ],
   "picks": [
     "winterfest",
-    "nutcracker",
-    "boardwalk",
     "xmasmarket",
-    "zoobilee",
-    "flyers"
+    "brickman",
+    "flyers",
+    "rooftop-movie",
+    "nyefireworks"
   ],
   "weekly": [
     {
@@ -89,27 +83,11 @@
       "note": "Runs Dec 18 to 24. Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. The downtown calendar also lists the Polar Express Tour, Grinch photos and Santa photos, plus A Christmas Carol Dec 20 to 24. Nightly times not stated.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24"
       ]
-    },
-    {
-      "id": "boardwalk",
-      "dates": [
-        "2026-12-20"
-      ],
-      "title": "Christmas on the Boardwalk: Photos with Santa",
-      "time": "11 AM to 4 PM",
-      "t": "11:00",
-      "place": "Pensacola Beach Boardwalk",
-      "area": "beaches",
-      "section": "free",
-      "free": true,
-      "note": "Free Santa photos on the boardwalk, per PensacolaBeach.com.",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/"
     },
     {
       "id": "xmasmarket",
@@ -124,33 +102,6 @@
       "free": true,
       "note": "Dec 13 to 23, admission free per PensacolaBeach.com. The downtown calendar lists it at 300 S Tarragona St for Dec 16 to 23, so check the event page for hours and exact spot.",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/"
-    },
-    {
-      "id": "nutcracker",
-      "date": "2026-12-18",
-      "end": "2026-12-20",
-      "title": "Ballet Pensacola: The Nutcracker",
-      "time": "Fri Dec 18 7 PM; Sat Dec 19 1:30 and 7 PM; Sun Dec 20 1:30 PM",
-      "t": "19:00",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "All four showtimes confirmed on the Saenger page. Prices not shown there.",
-      "src": "https://www.pensacolasaenger.com/events/"
-    },
-    {
-      "id": "ebenezer",
-      "dates": [
-        "2026-12-20"
-      ],
-      "title": "Ebenezer's Trailer Park Christmas Speck-Tac-Yule-R!",
-      "time": "See event page",
-      "t": "19:00",
-      "place": "400 S Jefferson St, downtown",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Holiday show listed on the downtown calendar; time and price not shown.",
-      "src": "https://downtownpensacola.com/events"
     },
     {
       "id": "flyers",
@@ -296,20 +247,6 @@
       "section": "entertainment",
       "note": "Retro Video Game Night Jan 29, Mardi Gras Night Jan 30, Friends and Family Jan 31, per the downtown calendar. Start times not listed.",
       "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "zoobilee",
-      "dates": [
-        "2026-12-20"
-      ],
-      "title": "Christmas Zoobilee at Gulf Breeze Zoo",
-      "time": "10 AM to 4 PM",
-      "t": "10:00",
-      "place": "Gulf Breeze Zoo, Gulf Breeze",
-      "area": "elsewhere",
-      "section": "seasonal",
-      "note": "Holiday day at the zoo; regular zoo admission required, per Must Do Pensacola.",
-      "src": "https://www.mustdopensacola.com/news/things-to-do-in-pensacola-december-2026"
     },
     {
       "id": "rooftop-movie",
@@ -739,5 +676,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "This run could not read any source pages (fetches were refused), so only past-dated items were removed. Events, restaurants, news and weather were not refreshed and may be out of date."
+  "coverage_note": "This run could not read any source pages (every fetch was refused), so only events that ended before Dec 21 were removed and picks were updated. Events, restaurants, news and weather were not refreshed and may be out of date; the weather shown is from an earlier forecast."
 }
