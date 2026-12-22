@@ -1,13 +1,7 @@
 {
   "generated": "2026-12-15T10:48:15-06:00",
-  "weekend_note": "Details were not refreshed this run, so check the weather and event pages before heading out. Picks for the next few days: Winterfest and the Christmas Market downtown are outdoors (the older forecast showed rain Dec 22, so confirm); Jim Brickman at the Saenger on Dec 23 and Ice Flyers hockey at the Bay Center are indoors.",
+  "weekend_note": "Details were not refreshed this run, so check the weather and event pages before heading out. Picks for the next few days: Winterfest and the Christmas Market downtown (Market ends Dec 23) are outdoors, and an earlier forecast showed rain Dec 22, so confirm. Jim Brickman at the Saenger on Dec 23 and Ice Flyers hockey at the Bay Center are indoors.",
   "weather": [
-    {
-      "date": "2026-12-21",
-      "hi": 64,
-      "lo": 53,
-      "rain": 2
-    },
     {
       "date": "2026-12-22",
       "hi": 70,
@@ -83,7 +77,6 @@
       "note": "Runs Dec 18 to 24. Visit Pensacola says the stage show is free; tour and photo tickets are sold at pensacolawinterfest.org. The downtown calendar also lists the Polar Express Tour, Grinch photos and Santa photos, plus A Christmas Carol Dec 20 to 24. Nightly times not stated.",
       "src": "https://www.visitpensacola.com/events/pensacola-winterfest/",
       "dates": [
-        "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24"
@@ -676,5 +669,5 @@
       "url": "https://forecast.weather.gov/MapClick.php?lat=30.44&lon=-87.19"
     }
   ],
-  "coverage_note": "This run could not read any source pages (every fetch was refused), so only events that ended before Dec 21 were removed and picks were updated. Events, restaurants, news and weather were not refreshed and may be out of date; the weather shown is from an earlier forecast."
+  "coverage_note": "This run could not read any source pages (every page fetch was blocked), so only past dates were removed and nothing new was researched. Events, restaurants, news and weather were not refreshed and may be out of date; the one weather day shown is from an earlier forecast."
 }
