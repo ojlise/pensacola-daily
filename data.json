@@ -3,12 +3,6 @@
   "weekend_note": "Heavy rain and possible severe storms are forecast Tuesday and Wednesday (Dec 22 and 23), so go indoors: Jim Brickman at the Saenger and Ice Flyers hockey on Wednesday. Winterfest is outdoors and runs through Christmas Eve, which may still see showers. Christmas Day and the weekend look dry and cool; Ice Flyers play Saturday and Sunday.",
   "weather": [
     {
-      "date": "2026-12-22",
-      "hi": 70,
-      "lo": 51,
-      "rain": 100
-    },
-    {
       "date": "2026-12-23",
       "hi": 73,
       "lo": 66,
@@ -120,7 +114,6 @@
       "note": "Runs through Dec 24 along Palafox Place with trolley tours, live shows, Santa and the Grinch. The downtown calendar lists Polar Express, Grinch and A Christmas Carol programs. Heavy rain is forecast Dec 22 and 23, so confirm before going. Times and prices: see event page.",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/",
       "dates": [
-        "2026-12-22",
         "2026-12-23",
         "2026-12-24"
       ]
@@ -918,5 +911,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Coverage was thin for Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze: no upcoming events were found there, and the NorthEscambia events page returned only old listings. Few new restaurant openings or status changes were found. Saenger shows after Jan 22 come from the downtown calendar. Dec 22 to 28 weather is an NWS-based forecast issued the morning of Dec 22; Dec 29 is from FOX Weather. Storm forecasts can change quickly."
+  "coverage_note": "Partial refresh Dec 23: web fetches for Visit Pensacola, Downtown Pensacola, WEAR, City of Pensacola, NorthEscambia, Must Do Pensacola and the NWS forecast were blocked or returned only old data, so only past dates were dropped. Events, weather, news and restaurant statuses are carried over from Dec 22 and may be stale; check current alerts. Coverage was already thin for Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze."
 }
