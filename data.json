@@ -1,57 +1,51 @@
 {
   "generated": "2026-12-22T09:07:15-06:00",
-  "weekend_note": "Heavy rain and possible severe storms are forecast Tuesday and Wednesday (Dec 22 and 23), so go indoors: Jim Brickman at the Saenger and Ice Flyers hockey on Wednesday. Winterfest is outdoors and runs through Christmas Eve, which may still see showers. Christmas Day and the weekend look dry and cool; Ice Flyers play Saturday and Sunday.",
+  "weekend_note": "Much colder after the storms: highs near 48 today and lows around 30 tonight, then dry and sunny for Christmas Day and Saturday. Showers are possible late Saturday night into Sunday morning (about 50% Sunday), so the Sunday 4:05 PM Ice Flyers game at the Bay Center is a safe indoor pick. Winterfest ends tonight, outdoors, so bundle up.",
   "weather": [
     {
-      "date": "2026-12-23",
-      "hi": 73,
-      "lo": 66,
-      "rain": 100
-    },
-    {
       "date": "2026-12-24",
-      "hi": 53,
-      "lo": 44,
-      "rain": 72
+      "hi": 48,
+      "lo": 30,
+      "rain": 20
     },
     {
       "date": "2026-12-25",
-      "hi": 55,
-      "lo": 31,
-      "rain": 12
+      "hi": 52,
+      "lo": 32,
+      "rain": 10
     },
     {
       "date": "2026-12-26",
-      "hi": 60,
-      "lo": 38,
-      "rain": 7
+      "hi": 58,
+      "lo": 50,
+      "rain": 30
     },
     {
       "date": "2026-12-27",
-      "hi": 66,
-      "lo": 46,
-      "rain": 13
+      "hi": 62,
+      "lo": 38,
+      "rain": 50
     },
     {
       "date": "2026-12-28",
-      "hi": 67,
-      "lo": 50,
-      "rain": 11
+      "hi": 58,
+      "lo": 38,
+      "rain": 10
     },
     {
       "date": "2026-12-29",
       "hi": 58,
-      "lo": 39,
-      "rain": 9
+      "lo": 35,
+      "rain": 10
     }
   ],
   "picks": [
-    "brickman",
     "winterfest",
     "flyers",
     "gaffigan",
     "pso-nye",
-    "nyefireworks"
+    "nyefireworks",
+    "plunge"
   ],
   "weekly": [
     {
@@ -111,31 +105,15 @@
       "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
       "area": "downtown",
       "section": "seasonal",
-      "note": "Runs through Dec 24 along Palafox Place with trolley tours, live shows, Santa and the Grinch. The downtown calendar lists Polar Express, Grinch and A Christmas Carol programs. Heavy rain is forecast Dec 22 and 23, so confirm before going. Times and prices: see event page.",
+      "note": "Last day is Dec 24 along Palafox Place, with trolley tours, live shows, Santa and the Grinch. Outdoors and cold tonight. Times and prices: see event page.",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/",
       "dates": [
-        "2026-12-23",
         "2026-12-24"
       ]
     },
     {
-      "id": "xmasmarket",
-      "date": "2026-12-13",
-      "end": "2026-12-23",
-      "title": "Pensacola Christmas Market",
-      "time": "See event page",
-      "t": "12:00",
-      "place": "Museum Plaza, Tarragona St",
-      "area": "downtown",
-      "section": "free",
-      "free": true,
-      "note": "Last day is Dec 23. Free admission; hours not listed. Outdoor market, and heavy rain is forecast, so check before going.",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/"
-    },
-    {
       "id": "flyers",
       "dates": [
-        "2026-12-23",
         "2026-12-26",
         "2026-12-27"
       ],
@@ -146,19 +124,7 @@
       "area": "downtown",
       "section": "entertainment",
       "src": "https://pensacolabeach.com/december-events-in-pensacola/",
-      "note": "Dec 23 Home for the Holidays, Dec 26 Military Appreciation Night, Dec 27 Moana Night, all vs Athens Rock Lobsters. Indoors. Prices not listed."
-    },
-    {
-      "id": "brickman",
-      "date": "2026-12-23",
-      "title": "Jim Brickman: A Christmas Celebration",
-      "time": "7 PM",
-      "t": "19:00",
-      "place": "Saenger Theatre, downtown",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Holiday concert, indoors.",
-      "src": "https://www.pensacolasaenger.com/events/"
+      "note": "Dec 26 Military Appreciation Night and Dec 27 Moana Night, both vs Athens Rock Lobsters. Indoors. Prices not listed."
     },
     {
       "id": "gaffigan",
@@ -276,20 +242,6 @@
       "section": "entertainment",
       "note": "Retro Video Game Night Jan 29, Mardi Gras Night Jan 30, Friends and Family Jan 31.",
       "src": "https://pensacolabeach.com/january-events-in-pensacola/"
-    },
-    {
-      "id": "rooftop-movie",
-      "dates": [
-        "2026-12-23"
-      ],
-      "title": "Holiday Movie Night at The Rooftop",
-      "time": "See event page",
-      "t": "19:00",
-      "place": "400 S Jefferson St, 4th floor",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Dec 23 shows Home Alone, per the downtown calendar; time not shown.",
-      "src": "https://downtownpensacola.com/events"
     },
     {
       "id": "elvis",
@@ -763,12 +715,6 @@
   ],
   "news": [
     {
-      "title": "Severe storms possible Dec 22 and 23",
-      "source": "Pensacola News Journal via Yahoo",
-      "url": "https://www.yahoo.com/news/weather-news/articles/pensacola-faces-severe-storm-threat-100126697.html",
-      "summary": "A Dec 19 forecast warned of two rounds of storms with possible tornadoes, damaging wind and 1 to 3 inches of rain. Check current alerts."
-    },
-    {
       "title": "Fort Pickens closes ahead of rough weather",
       "source": "WEAR",
       "url": "https://weartv.com/news/local/fort-pickens-area-to-close-amid-expected-inclement-weather",
@@ -911,5 +857,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Partial refresh Dec 23: web fetches for Visit Pensacola, Downtown Pensacola, WEAR, City of Pensacola, NorthEscambia, Must Do Pensacola and the NWS forecast were blocked or returned only old data, so only past dates were dropped. Events, weather, news and restaurant statuses are carried over from Dec 22 and may be stale; check current alerts. Coverage was already thin for Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze."
+  "coverage_note": "Limited refresh Dec 24: only the NWS zone forecast could be read. Weather comes from the NWS Mobile/Pensacola coastal zone forecast issued 1:56 AM Dec 24; it gives no rain chance for some days, so those use rough low numbers, Dec 26's low is the Saturday-night figure, and Dec 30 onward is omitted. Visit Pensacola, PensacolaBeach.com, WEAR, Must Do Pensacola, Local Pulse and the NorthEscambia events page were blocked, so events were only pruned (ended items dropped), and news, restaurants and Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage are carried over and may be stale. The generated time was left unchanged on purpose so the stale-data warning shows."
 }
