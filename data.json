@@ -1,44 +1,63 @@
 {
-  "generated": "2026-12-22T09:07:15-06:00",
-  "weekend_note": "Cold but dry for Christmas Day, then showers possible Saturday night into Sunday (about 50% Sunday). Indoor picks: the Ice Flyers games at the Bay Center Saturday night and Sunday afternoon (4:05 PM Sunday). Forecast and listings were not refreshed tonight, so double-check times on the event pages.",
+  "generated": "2026-12-25T14:43:41-06:00",
+  "weekend_note": "Cold but dry today, then a sunny Saturday near 58. Rain is likely Sunday morning (about 64%), clearing by Monday. Indoor picks: the Ice Flyers games at the Bay Center (Saturday night, Sunday afternoon) and Jim Gaffigan Monday. New Year's Eve looks dry and mild for the fireworks.",
   "weather": [
     {
       "date": "2026-12-25",
-      "hi": 52,
-      "lo": 32,
-      "rain": 10
+      "hi": 51,
+      "lo": 38,
+      "rain": 0
     },
     {
       "date": "2026-12-26",
       "hi": 58,
-      "lo": 50,
-      "rain": 30
+      "lo": 49,
+      "rain": 3
     },
     {
       "date": "2026-12-27",
       "hi": 62,
-      "lo": 38,
-      "rain": 50
+      "lo": 40,
+      "rain": 64
     },
     {
       "date": "2026-12-28",
-      "hi": 58,
+      "hi": 57,
       "lo": 38,
-      "rain": 10
+      "rain": 6
     },
     {
       "date": "2026-12-29",
-      "hi": 58,
-      "lo": 35,
+      "hi": 59,
+      "lo": 40,
       "rain": 10
+    },
+    {
+      "date": "2026-12-30",
+      "hi": 59,
+      "lo": 41,
+      "rain": 3
+    },
+    {
+      "date": "2026-12-31",
+      "hi": 61,
+      "lo": 47,
+      "rain": 5
+    },
+    {
+      "date": "2027-01-01",
+      "hi": 65,
+      "lo": 50,
+      "rain": 9
     }
   ],
   "picks": [
     "flyers",
-    "gaffigan",
+    "noonyeareve",
     "pso-nye",
     "nyefireworks",
-    "plunge"
+    "plunge",
+    "gaffigan"
   ],
   "weekly": [
     {
@@ -480,9 +499,42 @@
       "section": "entertainment",
       "note": "Time and price not listed.",
       "src": "https://downtownpensacola.com/events"
+    },
+    {
+      "id": "noonyeareve",
+      "date": "2026-12-31",
+      "title": "Noon Year's Eve balloon drop at the Naval Aviation Museum",
+      "time": "9 AM to 12:15 PM; drop at noon",
+      "t": "09:00",
+      "place": "National Naval Aviation Museum, 1750 Radford Blvd, NAS Pensacola",
+      "area": "elsewhere",
+      "section": "seasonal",
+      "note": "Kid-friendly countdown with 500 balloons falling in the Blue Angel Atrium. Admission listed at $15 per child, adults free; ticket details not fully confirmed. Base entry needs ID.",
+      "src": "https://www.mustdopensacola.com/news/pensacola-noon-years-eve-balloon-drop-2026"
+    },
+    {
+      "id": "sobercruise",
+      "date": "2026-12-31",
+      "title": "Ring in the New Year sober cruise",
+      "time": "11:15 PM",
+      "t": "23:15",
+      "place": "Frisky Mermaid Dolphin Cruises, Pensacola Beach Blvd",
+      "area": "beaches",
+      "section": "seasonal",
+      "note": "Alcohol-free boat cruise with a midnight toast. Booking is through the event page.",
+      "src": "https://www.visitpensacola.com/events/ring-in-the-new-year-sober-cruise-on-pensacola-beach"
     }
   ],
   "restaurants": [
+    {
+      "name": "Foxtail Coffee Co. (Gulf Breeze)",
+      "status": "soon",
+      "when": "Planned; no opening date announced",
+      "place": "Gulf Breeze Parkway near Saroco Rd (site not confirmed)",
+      "kind": "Coffee shop",
+      "note": "Plans were reported Dec 3; the company opened a Pensacola cafe at 500 W Jackson St in August.",
+      "src": "https://www.mustdopensacola.com/news/foxtail-coffee-gulf-breeze"
+    },
     {
       "name": "Maynard's Donut Co. at Bailey's Produce & Nursery",
       "status": "open",
@@ -693,40 +745,46 @@
   ],
   "news": [
     {
-      "title": "Fort Pickens closes ahead of rough weather",
+      "title": "Milton and Pensacola nonprofits offer free overnight shelter during freezes",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/fort-pickens-area-to-close-amid-expected-inclement-weather",
-      "summary": "The Fort Pickens area was set to close Monday evening until further notice, with a reopening review planned Thursday."
+      "url": "https://weartv.com/news/local/milton-partners-with-pensacola-nonprofits-to-offer-free-overnight-shelter-as-freezes-hit",
+      "summary": "A Santa Rosa County partnership with Pensacola nonprofits is providing overnight shelter for homeless residents during the cold Christmas stretch."
     },
     {
-      "title": "Four charged in Carey Vinson case; no one charged in his death",
+      "title": "Shoppers turn to small businesses for the holidays",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/3-arrested-1-wanted-in-fatal-shooting-of-carey-vinson-along-blackwater-river",
-      "summary": "Four men face charges including false statements and evidence tampering tied to the Nov. 22 Blackwater River shooting. A state review is pending."
+      "url": "https://weartv.com/news/local/pensacola-shoppers-turn-to-small-businesses-for-warmer-holiday-experience",
+      "summary": "Local shops report more foot traffic as shoppers pick them over big-box stores."
     },
     {
-      "title": "Crowd gathers at State Attorney's Office over Vinson death",
+      "title": "USO expands space at Pensacola airport",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/pensacola-community-gathers-at-state-attorneys-office-seeking-justice-for-carey-vinson",
-      "summary": "Dozens gathered Monday seeking accountability; the office has agreed to review the case further."
+      "url": "https://weartv.com/news/local/uso-expands-space-at-pensacola-airport-as-holiday-travel-brings-more-troops",
+      "summary": "The airport USO is growing its space to serve more service members traveling for the holidays."
     },
     {
-      "title": "$48.9 million grant for Port of Pensacola shipbuilding",
-      "source": "City of Pensacola",
-      "url": "https://www.cityofpensacola.com/m/newsflash",
-      "summary": "A federal economic development grant will fund port infrastructure, a berth and job training for advanced shipbuilding."
-    },
-    {
-      "title": "Old bus station fines top $96,000",
+      "title": "Legal Leaf closes five stores after federal hemp THC ban",
       "source": "WEAR",
-      "url": "https://weartv.com/news/local/pensacola-church-could-face-more-fines-as-city-code-penalties-top-96k-at-old-bus-station",
-      "summary": "A church-owned former Trailways station has unpaid code fines and was due for a Dec 22 enforcement hearing."
+      "url": "https://weartv.com/news/local/pensacola-area-legal-leaf-shuts-five-stores-after-federal-hemp-derived-thc-ban-hits",
+      "summary": "The chain is shutting five Northwest Florida stores following the federal ban on hemp-derived THC products."
     },
     {
-      "title": "City holiday closures and trash schedule changes",
-      "source": "City of Pensacola",
-      "url": "https://www.cityofpensacola.com/m/newsflash",
-      "summary": "City Hall is closed Dec 24, Dec 25 and Jan 1, and some sanitation pickups move a day early."
+      "title": "Truck identified in downtown Pensacola jewelry store burglary",
+      "source": "WEAR",
+      "url": "https://weartv.com/news/local/police-investigate-burglary-after-thieves-smash-car-through-pensacola-jewelry-store",
+      "summary": "Police say they have identified the truck tied to a break-in where a vehicle was driven through a downtown jewelry store."
+    },
+    {
+      "title": "Ferry Pass disaster resource center closes; help continues online",
+      "source": "WEAR",
+      "url": "https://weartv.com/news/local/ferry-pass-resource-center-for-disaster-recovery-closes-but-help-continues-online",
+      "summary": "The in-person recovery center has closed, with assistance still available online."
+    },
+    {
+      "title": "FEMA extends Isaias aid registration for Escambia County",
+      "source": "WEAR",
+      "url": "https://weartv.com/news/local/fema-extends-hurricane-isaias-aid-registration-deadline-to-jan-9-for-escambia-county",
+      "summary": "WEAR reports the individual-assistance registration deadline moved to Jan. 9; an older city notice listed Dec. 26, so confirm with FEMA."
     }
   ],
   "sources": [
@@ -835,5 +893,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Limited refresh Dec 25: all web fetches (NWS, Visit Pensacola, NorthEscambia, WEAR, Must Do Pensacola, Local Pulse) were refused because a permission request went unanswered, so no new research was done. Ended events were dropped and the weather is the Dec 24 NWS read minus past days; news, restaurants and Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage are carried over and may be stale. The generated time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Refreshed Dec 25: forecast from a weather.com copy (NWS page was only an October copy); events checked against the Downtown Pensacola calendar and two Must Do/Visit Pensacola pages; news from the WEAR local headline list (headlines and teasers only, articles not opened). Restaurants are mostly carried over, with only Foxtail Gulf Breeze added. NorthEscambia.com showed no current Gonzalez, Molino, Beulah or Cantonment events, and Perdido Key and Gulf Breeze event coverage is thin."
 }
