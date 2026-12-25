@@ -1,13 +1,7 @@
 {
   "generated": "2026-12-22T09:07:15-06:00",
-  "weekend_note": "Much colder after the storms: highs near 48 today and lows around 30 tonight, then dry and sunny for Christmas Day and Saturday. Showers are possible late Saturday night into Sunday morning (about 50% Sunday), so the Sunday 4:05 PM Ice Flyers game at the Bay Center is a safe indoor pick. Winterfest ends tonight, outdoors, so bundle up.",
+  "weekend_note": "Cold but dry for Christmas Day, then showers possible Saturday night into Sunday (about 50% Sunday). Indoor picks: the Ice Flyers games at the Bay Center Saturday night and Sunday afternoon (4:05 PM Sunday). Forecast and listings were not refreshed tonight, so double-check times on the event pages.",
   "weather": [
-    {
-      "date": "2026-12-24",
-      "hi": 48,
-      "lo": 30,
-      "rain": 20
-    },
     {
       "date": "2026-12-25",
       "hi": 52,
@@ -40,7 +34,6 @@
     }
   ],
   "picks": [
-    "winterfest",
     "flyers",
     "gaffigan",
     "pso-nye",
@@ -80,7 +73,6 @@
     {
       "id": "rooftop",
       "dates": [
-        "2026-12-24",
         "2026-12-31",
         "2027-01-07",
         "2027-01-14",
@@ -96,20 +88,6 @@
       "section": "entertainment",
       "note": "Thursday live music on the downtown calendar; times not shown.",
       "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "winterfest",
-      "title": "Winterfest",
-      "time": "See event page",
-      "t": "17:00",
-      "place": "Winterfest Plaza, 223 S Palafox Place, downtown",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Last day is Dec 24 along Palafox Place, with trolley tours, live shows, Santa and the Grinch. Outdoors and cold tonight. Times and prices: see event page.",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/",
-      "dates": [
-        "2026-12-24"
-      ]
     },
     {
       "id": "flyers",
@@ -857,5 +835,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Limited refresh Dec 24: only the NWS zone forecast could be read. Weather comes from the NWS Mobile/Pensacola coastal zone forecast issued 1:56 AM Dec 24; it gives no rain chance for some days, so those use rough low numbers, Dec 26's low is the Saturday-night figure, and Dec 30 onward is omitted. Visit Pensacola, PensacolaBeach.com, WEAR, Must Do Pensacola, Local Pulse and the NorthEscambia events page were blocked, so events were only pruned (ended items dropped), and news, restaurants and Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage are carried over and may be stale. The generated time was left unchanged on purpose so the stale-data warning shows."
+  "coverage_note": "Limited refresh Dec 25: all web fetches (NWS, Visit Pensacola, NorthEscambia, WEAR, Must Do Pensacola, Local Pulse) were refused because a permission request went unanswered, so no new research was done. Ended events were dropped and the weather is the Dec 24 NWS read minus past days; news, restaurants and Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage are carried over and may be stale. The generated time was left unchanged on purpose so the stale-data warning shows."
 }
