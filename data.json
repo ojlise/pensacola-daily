@@ -1,24 +1,12 @@
 {
   "generated": "2026-12-25T14:43:41-06:00",
-  "weekend_note": "Cold but dry today, then a sunny Saturday near 58. Rain is likely Sunday morning (about 64%), clearing by Monday. Indoor picks: the Ice Flyers games at the Bay Center (Saturday night, Sunday afternoon) and Jim Gaffigan Monday. New Year's Eve looks dry and mild for the fireworks.",
+  "weekend_note": "Light rain this morning (forecast shows 100%), then a dry, cool week with highs in the upper 50s. New Year's Eve looks dry near 61, and New Year's Day near 65. Indoor pick today: the Ice Flyers game at the Bay Center (4:05 PM). Showers return Sunday, Jan 3 (about 38%).",
   "weather": [
-    {
-      "date": "2026-12-25",
-      "hi": 51,
-      "lo": 38,
-      "rain": 0
-    },
-    {
-      "date": "2026-12-26",
-      "hi": 58,
-      "lo": 49,
-      "rain": 3
-    },
     {
       "date": "2026-12-27",
       "hi": 62,
-      "lo": 40,
-      "rain": 64
+      "lo": 42,
+      "rain": 100
     },
     {
       "date": "2026-12-28",
@@ -30,25 +18,37 @@
       "date": "2026-12-29",
       "hi": 59,
       "lo": 40,
-      "rain": 10
+      "rain": 7
     },
     {
       "date": "2026-12-30",
-      "hi": 59,
-      "lo": 41,
-      "rain": 3
+      "hi": 57,
+      "lo": 40,
+      "rain": 4
     },
     {
       "date": "2026-12-31",
       "hi": 61,
-      "lo": 47,
-      "rain": 5
+      "lo": 45,
+      "rain": 4
     },
     {
       "date": "2027-01-01",
       "hi": 65,
       "lo": 50,
-      "rain": 9
+      "rain": 5
+    },
+    {
+      "date": "2027-01-02",
+      "hi": 66,
+      "lo": 53,
+      "rain": 6
+    },
+    {
+      "date": "2027-01-03",
+      "hi": 66,
+      "lo": 58,
+      "rain": 38
     }
   ],
   "picks": [
@@ -111,7 +111,6 @@
     {
       "id": "flyers",
       "dates": [
-        "2026-12-26",
         "2026-12-27"
       ],
       "title": "Pensacola Ice Flyers home games",
@@ -893,5 +892,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Refreshed Dec 25: forecast from a weather.com copy (NWS page was only an October copy); events checked against the Downtown Pensacola calendar and two Must Do/Visit Pensacola pages; news from the WEAR local headline list (headlines and teasers only, articles not opened). Restaurants are mostly carried over, with only Foxtail Gulf Breeze added. NorthEscambia.com showed no current Gonzalez, Molino, Beulah or Cantonment events, and Perdido Key and Gulf Breeze event coverage is thin."
+  "coverage_note": "Partial refresh Dec 27: only the 8-day forecast (a weather.com copy with no timestamp) was updated and the finished Dec 26 game removed. Events, restaurants and news were NOT rechecked because page reads were blocked this run, so those sections are carried over from Dec 25 and the Generated time was left unchanged. NorthEscambia.com, Gonzalez/Molino/Beulah/Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
 }
