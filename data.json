@@ -1,25 +1,7 @@
 {
   "generated": "2026-12-25T14:43:41-06:00",
-  "weekend_note": "Light rain this morning (forecast shows 100%), then a dry, cool week with highs in the upper 50s. New Year's Eve looks dry near 61, and New Year's Day near 65. Indoor pick today: the Ice Flyers game at the Bay Center (4:05 PM). Showers return Sunday, Jan 3 (about 38%).",
+  "weekend_note": "Forecast could not be refreshed tonight; the last good numbers (Dec 25) showed a dry, cool stretch through New Year's Day (highs about 57 to 65) with showers possible Sunday, Jan 3. Indoor pick: Pensacola Symphony Orchestra at the Saenger on New Year's Eve. Saturday, Jan 2 brings the Mardi Gras Kick-Off downtown.",
   "weather": [
-    {
-      "date": "2026-12-27",
-      "hi": 62,
-      "lo": 42,
-      "rain": 100
-    },
-    {
-      "date": "2026-12-28",
-      "hi": 57,
-      "lo": 38,
-      "rain": 6
-    },
-    {
-      "date": "2026-12-29",
-      "hi": 59,
-      "lo": 40,
-      "rain": 7
-    },
     {
       "date": "2026-12-30",
       "hi": 57,
@@ -52,12 +34,12 @@
     }
   ],
   "picks": [
-    "flyers",
     "noonyeareve",
     "pso-nye",
     "nyefireworks",
     "plunge",
-    "gaffigan"
+    "mardigras-kick",
+    "noonyear"
   ],
   "weekly": [
     {
@@ -106,32 +88,6 @@
       "area": "downtown",
       "section": "entertainment",
       "note": "Thursday live music on the downtown calendar; times not shown.",
-      "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "flyers",
-      "dates": [
-        "2026-12-27"
-      ],
-      "title": "Pensacola Ice Flyers home games",
-      "time": "7:05 PM (Dec 27 is 4:05 PM)",
-      "t": "19:05",
-      "place": "Pensacola Bay Center",
-      "area": "downtown",
-      "section": "entertainment",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/",
-      "note": "Dec 26 Military Appreciation Night and Dec 27 Moana Night, both vs Athens Rock Lobsters. Indoors. Prices not listed."
-    },
-    {
-      "id": "gaffigan",
-      "date": "2026-12-28",
-      "title": "Jim Gaffigan: Everything is Wonderful!",
-      "time": "See event page",
-      "t": "19:00",
-      "place": "Pensacola Bay Center, 201 E Gregory St",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "Listed Dec 28 on the downtown calendar; confirm time and tickets on the event page.",
       "src": "https://downtownpensacola.com/events"
     },
     {
@@ -270,13 +226,13 @@
       "id": "mardigras-kick",
       "date": "2027-01-02",
       "title": "Pensacola Mardi Gras Kick-Off Celebration",
-      "time": "5 PM",
+      "time": "Doors 5 PM; floats on the street by about 5:45 PM",
       "t": "17:00",
-      "place": "Seville Quarter, downtown",
+      "place": "Seville Quarter, then a second line through downtown to the Artel Art Gallery",
       "area": "downtown",
       "section": "seasonal",
-      "note": "Floats, krewes, second line and free King Cake while supplies last.",
-      "src": "https://pensacolabeach.com/january-events-in-pensacola/"
+      "note": "A record 35 floats and krewes are expected; free king cake from J's Bakery at the Artel Art Gallery steps.",
+      "src": "https://weartv.com/features/community-calendar/pensacola-mardi-gras-kicks-off-the-2027-season-january-2"
     },
     {
       "id": "tosca",
@@ -892,5 +848,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Partial refresh Dec 27: only the 8-day forecast (a weather.com copy with no timestamp) was updated and the finished Dec 26 game removed. Events, restaurants and news were NOT rechecked because page reads were blocked this run, so those sections are carried over from Dec 25 and the Generated time was left unchanged. NorthEscambia.com, Gonzalez/Molino/Beulah/Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
+  "coverage_note": "Partial refresh Dec 30: only past events (Dec 27 and 28) and past forecast days were removed, and the Mardi Gras Kick-Off details were updated from WEAR. Page reads for Visit Pensacola, NorthEscambia.com, Must Do Pensacola and WEAR news were refused this run and the NWS copy was stale (Dec 11), so the forecast, restaurants and news are carried over from Dec 25 and the Generated time was left unchanged. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
 }
