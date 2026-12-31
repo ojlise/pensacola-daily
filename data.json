@@ -3,12 +3,6 @@
   "weekend_note": "Forecast could not be refreshed tonight; the last good numbers (Dec 25) showed a dry, cool stretch through New Year's Day (highs about 57 to 65) with showers possible Sunday, Jan 3. Indoor pick: Pensacola Symphony Orchestra at the Saenger on New Year's Eve. Saturday, Jan 2 brings the Mardi Gras Kick-Off downtown.",
   "weather": [
     {
-      "date": "2026-12-30",
-      "hi": 57,
-      "lo": 40,
-      "rain": 4
-    },
-    {
       "date": "2026-12-31",
       "hi": 61,
       "lo": 45,
@@ -313,11 +307,11 @@
       "title": "Downtown 2nd Line Tuesdays",
       "time": "5:30 PM",
       "t": "17:30",
-      "place": "Palafox Street, downtown",
+      "place": "Location changes weekly across Escambia County",
       "area": "downtown",
       "section": "seasonal",
-      "note": "Weekly Mardi Gras season second line; no price listed.",
-      "src": "https://pensacolabeach.com/january-events-in-pensacola/"
+      "note": "Weekly Mardi Gras season second line; the organizer posts each week's spot on social media. No price listed.",
+      "src": "https://www.fox10tv.com/2026/12/29/pensacola-mardi-gras/"
     },
     {
       "id": "beachrun",
@@ -386,13 +380,13 @@
       "id": "mlk",
       "date": "2027-01-18",
       "title": "38th Annual MLK Jr. Parade",
-      "time": "11 AM",
+      "time": "11 AM to 3 PM",
       "t": "11:00",
       "place": "Downtown Pensacola",
       "area": "downtown",
       "section": "free",
       "note": "Annual parade.",
-      "src": "https://pensacolabeach.com/january-events-in-pensacola/",
+      "src": "https://allevents.in/pensacola/2027-mlk-jr-pensacola-parade/200031397234019",
       "free": true
     },
     {
@@ -447,13 +441,13 @@
       "id": "mambo",
       "date": "2027-02-04",
       "title": "Pensacola Mardi Gras Mambo with DJ Pauly D, Trina and Mike Jones",
-      "time": "See event page",
-      "t": "19:00",
+      "time": "Doors 5:30 PM",
+      "t": "17:30",
       "place": "Pensacola Bay Center, 201 E Gregory St",
       "area": "downtown",
       "section": "entertainment",
-      "note": "Time and price not listed.",
-      "src": "https://downtownpensacola.com/events"
+      "note": "DJ Pauly D headlines; tickets through Ticketmaster, price not shown.",
+      "src": "https://www.fox10tv.com/2026/12/29/pensacola-mardi-gras/"
     },
     {
       "id": "noonyeareve",
@@ -478,6 +472,88 @@
       "section": "seasonal",
       "note": "Alcohol-free boat cruise with a midnight toast. Booking is through the event page.",
       "src": "https://www.visitpensacola.com/events/ring-in-the-new-year-sober-cruise-on-pensacola-beach"
+    },
+    {
+      "id": "pumpkinrace",
+      "date": "2027-01-09",
+      "title": "42nd Annual Great Pumpkin Race",
+      "time": "8 AM",
+      "t": "08:00",
+      "place": "Starts at 12th Ave and Moreno St, East Hill",
+      "area": "downtown",
+      "section": "seasonal",
+      "note": "Annual post-holiday run; price not listed, see event page.",
+      "src": "https://allevents.in/pensacola/42nd-annual-great-pumpkin-race/200031397231816"
+    },
+    {
+      "id": "pawdi-parade",
+      "date": "2027-02-06",
+      "title": "Pensacola Grand Mardi Gras Parade",
+      "time": "2 PM",
+      "t": "14:00",
+      "place": "Palafox Street, downtown",
+      "area": "downtown",
+      "section": "free",
+      "free": true,
+      "note": "Grand parade of the Mardi Gras season; see Fox10 for the season lineup.",
+      "src": "https://www.fox10tv.com/2026/12/29/pensacola-mardi-gras/"
+    },
+    {
+      "id": "fattuesday",
+      "date": "2027-02-09",
+      "title": "Fat Tuesday Celebration",
+      "time": "5 PM to midnight",
+      "t": "17:00",
+      "place": "Seville Quarter, downtown",
+      "area": "downtown",
+      "section": "seasonal",
+      "note": "Krewe takeover at 5 PM, coronation at 7 PM, finale at Phineas Phogg's.",
+      "src": "https://www.fox10tv.com/2026/12/29/pensacola-mardi-gras/"
+    },
+    {
+      "id": "foodees",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "title": "FOODEESFEST Pensacola",
+      "time": "Fri 1 PM through Sun 7 PM",
+      "t": "13:00",
+      "place": "Pensacola Interstate Fair grounds",
+      "area": "elsewhere",
+      "section": "free",
+      "free": true,
+      "note": "Food trucks and craft vendors, listed as free.",
+      "src": "https://allevents.in/pensacola/foodeesfest-pensacola-florida-40-food-trucks-and-craft-vendors/100001992365329333"
+    },
+    {
+      "id": "bluesfest",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "title": "Gulf Coast Blues Fest Valentine Edition",
+      "time": "Fri 8 PM through Sun 10 PM",
+      "t": "20:00",
+      "place": "Pensacola Interstate Fair grounds",
+      "area": "elsewhere",
+      "section": "entertainment",
+      "note": "Listed at $36 to $186 depending on ticket.",
+      "src": "https://allevents.in/pensacola/gulf-coast-blues-fest-valentine-edition/100002004845182911"
+    },
+    {
+      "id": "doublebridge",
+      "date": "2027-02-13",
+      "title": "Double Bridge Run 2027 (15K)",
+      "time": "7 AM",
+      "t": "07:00",
+      "place": "Starts downtown Pensacola",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Price not listed, see event page.",
+      "src": "https://allevents.in/pensacola/double-bridge-run-2027/200030396614746"
     }
   ],
   "restaurants": [
@@ -848,5 +924,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Partial refresh Dec 30: only past events (Dec 27 and 28) and past forecast days were removed, and the Mardi Gras Kick-Off details were updated from WEAR. Page reads for Visit Pensacola, NorthEscambia.com, Must Do Pensacola and WEAR news were refused this run and the NWS copy was stale (Dec 11), so the forecast, restaurants and news are carried over from Dec 25 and the Generated time was left unchanged. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
+  "coverage_note": "Partial refresh Dec 31: past forecast day removed; Mardi Gras season dates (Fox10) and several Jan and Feb events (AllEvents) added. No current forecast was found (NWS and weather.com copies were a year or more old), so the remaining forecast days are carried over from Dec 25 and may be off. WEAR, Must Do Pensacola and NorthEscambia.com pages were refused, so news and restaurant statuses are carried over from Dec 25 and the Generated time was left unchanged. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
 }
