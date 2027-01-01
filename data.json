@@ -1,46 +1,58 @@
 {
-  "generated": "2026-12-25T14:43:41-06:00",
-  "weekend_note": "Forecast could not be refreshed tonight; the last good numbers (Dec 25) showed a dry, cool stretch through New Year's Day (highs about 57 to 65) with showers possible Sunday, Jan 3. Indoor pick: Pensacola Symphony Orchestra at the Saenger on New Year's Eve. Saturday, Jan 2 brings the Mardi Gras Kick-Off downtown.",
+  "generated": "2027-01-01T03:05:00-06:00",
+  "weekend_note": "Sunny and dry through Sunday (highs 65 to 67), so Saturday's Mardi Gras Kick-Off downtown at 5 PM is a good outdoor bet. Showers move in Sunday night and turn likely Monday and Tuesday (70 to 80 percent), so plan indoors midweek: Judy Collins at the Saenger on Wednesday, Jan 6 (about a 50 percent chance of showers) or Saturday's UWF basketball game.",
   "weather": [
-    {
-      "date": "2026-12-31",
-      "hi": 61,
-      "lo": 45,
-      "rain": 4
-    },
     {
       "date": "2027-01-01",
       "hi": 65,
       "lo": 50,
-      "rain": 5
+      "rain": 0
     },
     {
       "date": "2027-01-02",
-      "hi": 66,
+      "hi": 67,
       "lo": 53,
-      "rain": 6
+      "rain": 0
     },
     {
       "date": "2027-01-03",
       "hi": 66,
-      "lo": 58,
-      "rain": 38
+      "lo": 56,
+      "rain": 40
+    },
+    {
+      "date": "2027-01-04",
+      "hi": 65,
+      "lo": 59,
+      "rain": 80
+    },
+    {
+      "date": "2027-01-05",
+      "hi": 67,
+      "lo": 57,
+      "rain": 70
+    },
+    {
+      "date": "2027-01-06",
+      "hi": 66,
+      "lo": 53,
+      "rain": 50
     }
   ],
   "picks": [
-    "noonyeareve",
-    "pso-nye",
-    "nyefireworks",
     "plunge",
+    "firstfriday",
     "mardigras-kick",
-    "noonyear"
+    "noonyear",
+    "uwf-jan2",
+    "judy"
   ],
   "weekly": [
     {
       "day": "Saturday",
       "title": "Palafox Market",
       "place": "50 N Palafox St, downtown",
-      "note": "Saturday market; the downtown calendar had listed Dec 26. Hours not shown, so check the event page. Free to browse.",
+      "note": "Saturday market downtown; hours not shown, so check the event page. Free to browse.",
       "src": "https://downtownpensacola.com/events"
     },
     {
@@ -53,22 +65,8 @@
   ],
   "events": [
     {
-      "id": "firstcity",
-      "date": "2026-11-04",
-      "title": "First City Lights Festival",
-      "time": "Kickoff Nov 4 on Palafox; lights continue through the season. Times not listed",
-      "t": "17:00",
-      "place": "Palafox Street, downtown",
-      "area": "downtown",
-      "section": "seasonal",
-      "note": "Holiday lights along Palafox continue through the season after the Nov 4 kickoff; hours not listed, so see the event page.",
-      "src": "https://pensacolabeach.com/november-events-in-pensacola/",
-      "end": "2026-12-31"
-    },
-    {
       "id": "rooftop",
       "dates": [
-        "2026-12-31",
         "2027-01-07",
         "2027-01-14",
         "2027-01-21",
@@ -83,31 +81,6 @@
       "section": "entertainment",
       "note": "Thursday live music on the downtown calendar; times not shown.",
       "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "pso-nye",
-      "date": "2026-12-31",
-      "title": "Pensacola Symphony Orchestra: My Way, featuring Ashley Brown",
-      "time": "7 PM",
-      "t": "19:00",
-      "place": "Saenger Theatre, 118 S Palafox Pl",
-      "area": "downtown",
-      "section": "entertainment",
-      "note": "New Year's Eve concert listed on the downtown calendar.",
-      "src": "https://www.pensacolasaenger.com/events/"
-    },
-    {
-      "id": "nyefireworks",
-      "date": "2026-12-31",
-      "title": "Pensacola Beach New Year's Eve fireworks",
-      "time": "Midnight",
-      "t": "23:59",
-      "place": "Pensacola Beach, over Santa Rosa Sound",
-      "area": "beaches",
-      "section": "free",
-      "free": true,
-      "note": "Free midnight fireworks over Santa Rosa Sound, per PensacolaBeach.com.",
-      "src": "https://pensacolabeach.com/december-events-in-pensacola/"
     },
     {
       "id": "plunge",
@@ -450,30 +423,6 @@
       "src": "https://www.fox10tv.com/2026/12/29/pensacola-mardi-gras/"
     },
     {
-      "id": "noonyeareve",
-      "date": "2026-12-31",
-      "title": "Noon Year's Eve balloon drop at the Naval Aviation Museum",
-      "time": "9 AM to 12:15 PM; drop at noon",
-      "t": "09:00",
-      "place": "National Naval Aviation Museum, 1750 Radford Blvd, NAS Pensacola",
-      "area": "elsewhere",
-      "section": "seasonal",
-      "note": "Kid-friendly countdown with 500 balloons falling in the Blue Angel Atrium. Admission listed at $15 per child, adults free; ticket details not fully confirmed. Base entry needs ID.",
-      "src": "https://www.mustdopensacola.com/news/pensacola-noon-years-eve-balloon-drop-2026"
-    },
-    {
-      "id": "sobercruise",
-      "date": "2026-12-31",
-      "title": "Ring in the New Year sober cruise",
-      "time": "11:15 PM",
-      "t": "23:15",
-      "place": "Frisky Mermaid Dolphin Cruises, Pensacola Beach Blvd",
-      "area": "beaches",
-      "section": "seasonal",
-      "note": "Alcohol-free boat cruise with a midnight toast. Booking is through the event page.",
-      "src": "https://www.visitpensacola.com/events/ring-in-the-new-year-sober-cruise-on-pensacola-beach"
-    },
-    {
       "id": "pumpkinrace",
       "date": "2027-01-09",
       "title": "42nd Annual Great Pumpkin Race",
@@ -554,6 +503,56 @@
       "section": "entertainment",
       "note": "Price not listed, see event page.",
       "src": "https://allevents.in/pensacola/double-bridge-run-2027/200030396614746"
+    },
+    {
+      "id": "uwf-jan2",
+      "date": "2027-01-02",
+      "title": "West Florida Argonauts vs. Austin Peay (basketball)",
+      "time": "1 PM",
+      "t": "13:00",
+      "place": "UWF Field House, 2344 Campus Dr area, Pensacola",
+      "area": "elsewhere",
+      "section": "entertainment",
+      "note": "College basketball at UWF; ticket listings start around $30.",
+      "src": "https://americanarenas.com/city/pensacola-events/january/"
+    },
+    {
+      "id": "coastalwed",
+      "date": "2027-01-10",
+      "title": "Coastal Weddings Expo",
+      "time": "1 PM",
+      "t": "13:00",
+      "place": "Pensacola Bay Center, 201 E Gregory St",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "Wedding-planning expo; listed from about $18.",
+      "src": "https://americanarenas.com/city/pensacola-events/january/"
+    },
+    {
+      "id": "monstertruck",
+      "dates": [
+        "2027-01-16"
+      ],
+      "title": "Monster Truck Wars",
+      "time": "12 PM and 6 PM shows",
+      "t": "12:00",
+      "place": "Escambia County Equestrian Center, 7750 Mobile Hwy",
+      "area": "elsewhere",
+      "section": "entertainment",
+      "note": "Two shows Saturday; tickets listed from about $44 to $56.",
+      "src": "https://americanarenas.com/city/pensacola-events/january/"
+    },
+    {
+      "id": "foolhouse",
+      "date": "2027-01-23",
+      "title": "Fool House: The Ultimate 90s Dance Party",
+      "time": "8 PM",
+      "t": "20:00",
+      "place": "Vinyl Music Hall, 2 S Palafox St",
+      "area": "downtown",
+      "section": "entertainment",
+      "note": "90s-themed dance night; see the event page for price.",
+      "src": "https://americanarenas.com/tickets/fool-house-the-ultimate-90s-dance-party/"
     }
   ],
   "restaurants": [
@@ -924,5 +923,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Partial refresh Dec 31: past forecast day removed; Mardi Gras season dates (Fox10) and several Jan and Feb events (AllEvents) added. No current forecast was found (NWS and weather.com copies were a year or more old), so the remaining forecast days are carried over from Dec 25 and may be off. WEAR, Must Do Pensacola and NorthEscambia.com pages were refused, so news and restaurant statuses are carried over from Dec 25 and the Generated time was left unchanged. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
+  "coverage_note": "Refreshed Jan 1: forecast comes from the National Weather Service (NWS Mobile, updated 12:51 AM Jan 1) and covers through Jan 6; rain percent is the highest value listed for each day and night, and 0 means none was stated. Events added from American Arenas (January listings, first 22 only) and FOX10. News headlines and restaurant statuses were NOT refreshed: WEAR, WKRG and NorthEscambia.com pages would not load and the restaurant articles found were undated, so those sections carry over from Dec 25. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
 }
