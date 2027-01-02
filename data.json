@@ -1,51 +1,51 @@
 {
   "generated": "2027-01-01T03:05:00-06:00",
-  "weekend_note": "Sunny and dry through Sunday (highs 65 to 67), so Saturday's Mardi Gras Kick-Off downtown at 5 PM is a good outdoor bet. Showers move in Sunday night and turn likely Monday and Tuesday (70 to 80 percent), so plan indoors midweek: Judy Collins at the Saenger on Wednesday, Jan 6 (about a 50 percent chance of showers) or Saturday's UWF basketball game.",
+  "weekend_note": "Saturday, Jan 2 is mild and dry (about 68), so the Mardi Gras Kick-Off downtown at 5 PM is the best outdoor bet. A 20 percent shower chance arrives late Sunday, then rain chances rise Monday through Wednesday (40 to 60 percent). Indoor options: UWF basketball Saturday, and Judy Collins at the Saenger on Wednesday, Jan 6.",
   "weather": [
     {
-      "date": "2027-01-01",
-      "hi": 65,
-      "lo": 50,
-      "rain": 0
-    },
-    {
       "date": "2027-01-02",
-      "hi": 67,
-      "lo": 53,
+      "hi": 68,
+      "lo": 54,
       "rain": 0
     },
     {
       "date": "2027-01-03",
-      "hi": 66,
-      "lo": 56,
-      "rain": 40
+      "hi": 67,
+      "lo": 53,
+      "rain": 20
     },
     {
       "date": "2027-01-04",
-      "hi": 65,
-      "lo": 59,
-      "rain": 80
+      "hi": 61,
+      "lo": 51,
+      "rain": 60
     },
     {
       "date": "2027-01-05",
-      "hi": 67,
-      "lo": 57,
-      "rain": 70
+      "hi": 63,
+      "lo": 52,
+      "rain": 50
     },
     {
       "date": "2027-01-06",
-      "hi": 66,
-      "lo": 53,
-      "rain": 50
+      "hi": 64,
+      "lo": 51,
+      "rain": 40
+    },
+    {
+      "date": "2027-01-07",
+      "hi": 64,
+      "lo": 51,
+      "rain": 0
     }
   ],
   "picks": [
-    "plunge",
-    "firstfriday",
     "mardigras-kick",
     "noonyear",
     "uwf-jan2",
-    "judy"
+    "secondline",
+    "judy",
+    "pso-jan"
   ],
   "weekly": [
     {
@@ -81,18 +81,6 @@
       "section": "entertainment",
       "note": "Thursday live music on the downtown calendar; times not shown.",
       "src": "https://downtownpensacola.com/events"
-    },
-    {
-      "id": "plunge",
-      "date": "2027-01-01",
-      "title": "Polar Bear Plunge",
-      "time": "Noon to 3 PM",
-      "t": "12:00",
-      "place": "Paradise Bar & Grill, Pensacola Beach",
-      "area": "beaches",
-      "section": "seasonal",
-      "note": "$10 registration; commemorative T-shirt $20. Benefits the Pensacola Beach Chamber.",
-      "src": "https://pensacolabeach.com/january-events-in-pensacola/"
     },
     {
       "id": "judy",
@@ -243,10 +231,6 @@
     },
     {
       "id": "firstfriday",
-      "dates": [
-        "2027-01-01",
-        "2027-02-05"
-      ],
       "title": "First Fridays Art Walk",
       "time": "See event page",
       "t": "17:00",
@@ -254,7 +238,8 @@
       "area": "downtown",
       "section": "entertainment",
       "note": "Monthly art walk on the downtown calendar; hours not shown.",
-      "src": "https://downtownpensacola.com/events"
+      "src": "https://downtownpensacola.com/events",
+      "date": "2027-02-05"
     },
     {
       "id": "noonyear",
@@ -530,9 +515,6 @@
     },
     {
       "id": "monstertruck",
-      "dates": [
-        "2027-01-16"
-      ],
       "title": "Monster Truck Wars",
       "time": "12 PM and 6 PM shows",
       "t": "12:00",
@@ -540,7 +522,8 @@
       "area": "elsewhere",
       "section": "entertainment",
       "note": "Two shows Saturday; tickets listed from about $44 to $56.",
-      "src": "https://americanarenas.com/city/pensacola-events/january/"
+      "src": "https://americanarenas.com/city/pensacola-events/january/",
+      "date": "2027-01-16"
     },
     {
       "id": "foolhouse",
@@ -923,5 +906,5 @@
       "url": "https://www.yahoo.com/news/"
     }
   ],
-  "coverage_note": "Refreshed Jan 1: forecast comes from the National Weather Service (NWS Mobile, updated 12:51 AM Jan 1) and covers through Jan 6; rain percent is the highest value listed for each day and night, and 0 means none was stated. Events added from American Arenas (January listings, first 22 only) and FOX10. News headlines and restaurant statuses were NOT refreshed: WEAR, WKRG and NorthEscambia.com pages would not load and the restaurant articles found were undated, so those sections carry over from Dec 25. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin."
+  "coverage_note": "Partial refresh Jan 2: forecast from the National Weather Service point forecast (updated 12:51 AM Jan 2, through Jan 7; rain percent is the highest value listed for each day or night, 0 means none was stated). Ended events pruned. News headlines and restaurant statuses were NOT refreshed: WEAR, NorthEscambia.com and PNJ fetches were blocked this run, so those sections carry over. Gonzalez, Molino, Beulah, Cantonment, Perdido Key and Gulf Breeze coverage remains thin. The generated time was left unchanged so the stale-data warning shows."
 }
